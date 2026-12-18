@@ -1,3 +1,4 @@
+import { useYear } from "../contexts/YearContext";
 import { EditionBadge } from "../components/Layout/EditionBadge";
 import { useState, useMemo } from "react";
 import type { Country, SubnationalEntity } from "../types";
@@ -19,6 +20,8 @@ interface FlatEntity {
 
 export function SubnationalPage({ countries }: Props) {
   const { t, lang } = useTranslation();
+  const { year } = useYear();
+  const ceilings = year === 2026 ? ['103 000 $', '68 900 $'] : year === 2025 ? ['98 000 $', '65 700 $'] : null;
   const [search, setSearch] = useState("");
   const [countryFilter, setCountryFilter] = useState("all");
   const [mapIndicator, setMapIndicator] = useState<SubIndicator>("paternity");
@@ -132,7 +135,7 @@ export function SubnationalPage({ countries }: Props) {
               label={lang === 'fr' ? 'Congé maternité' : 'Maternity leave'}
               qc={lang === 'fr' ? '18 sem. à 70 %' : '18 wk. at 70%'}
               note={lang === 'fr' ? '(Rég. particulier : 15 sem. à 75 %)' : '(Special plan: 15 wk. at 75%)'}
-              federal={formatDuration(canada.maternity?.durationMonths?.paid ?? null, lang)}
+              federal={lang === 'fr' ? 'Jusqu’à 15 sem. à 55 %' : 'Up to 15 wk. at 55%'}
             />
             <KeyStat
               label={lang === 'fr' ? 'Congé paternité' : 'Paternity leave'}
@@ -143,9 +146,9 @@ export function SubnationalPage({ countries }: Props) {
             />
             <KeyStat
               label={lang === 'fr' ? 'Taux de remplacement' : 'Replacement rate'}
-              qc={lang === 'fr' ? '70 %' : '70%'}
+              qc={lang === 'fr' ? '55 % ou 70 %' : '55% or 70%'}
               note={lang === 'fr' ? '(Rég. particulier : 75 %)' : '(Special plan: 75%)'}
-              federal="55%"
+              federal={lang === 'fr' ? '55 % au standard; 33 % au parental prolongé' : '55% standard; 33% extended parental'}
               highlight
             />
             <KeyStat
@@ -158,8 +161,8 @@ export function SubnationalPage({ countries }: Props) {
           {/* Explanation */}
           <div className="bg-white/80 dark:bg-slate-800/80 backdrop-blur rounded-2xl p-4 text-xs sm:text-sm text-indigo-900 dark:text-indigo-200 leading-relaxed border border-indigo-100 dark:border-slate-700">
             {lang === 'fr'
-              ? "Le RQAP offre deux options au choix des parents : le régime de base (durée plus longue, taux de 70 %) et le régime particulier (durée plus courte, taux de 75 %). Les prestations sont versées directement par le Conseil de gestion de l'assurance parentale."
-              : "QPIP offers parents two choices: the basic plan (longer duration, 70% replacement rate) and the special plan (shorter duration, 75% replacement rate). Benefits are administered directly by the Conseil de gestion de l'assurance parentale."}
+              ? "Le RQAP offre deux options au choix des parents : le régime de base (durée plus longue, taux de 55 % ou de 70 % selon la prestation) et le régime particulier (durée plus courte, taux de 75 %). Les prestations sont versées directement par le Conseil de gestion de l'assurance parentale."
+              : "QPIP offers parents two choices: the basic plan (longer duration, 55% or 70% depending on the benefit) and the special plan (shorter duration, 75% replacement rate). Benefits are administered directly by the Conseil de gestion de l'assurance parentale."}
           </div>
 
           {/* Comparison table */}
@@ -186,7 +189,7 @@ export function SubnationalPage({ countries }: Props) {
                   label={lang === 'fr' ? 'Congé maternité' : 'Maternity leave'}
                   base={lang === 'fr' ? '18 sem. à 70 %' : '18 wk. at 70%'}
                   special={lang === 'fr' ? '15 sem. à 75 %' : '15 wk. at 75%'}
-                  fed={`${formatDuration(canada.maternity?.durationMonths?.total ?? null, lang)} — ${canada.maternity?.paymentRate ?? 0}%`}
+                  fed={lang === 'fr' ? 'Jusqu’à 15 sem. à 55 %' : 'Up to 15 wk. at 55%'}
                 />
                 <CompareRow
                   label={lang === 'fr' ? 'Congé paternité' : 'Paternity leave'}
@@ -197,9 +200,9 @@ export function SubnationalPage({ countries }: Props) {
                 />
                 <CompareRow
                   label={lang === 'fr' ? 'Congé parental (partageable)' : 'Parental leave (shareable)'}
-                  base={lang === 'fr' ? '32 sem. à 70 %, puis 25 sem. à 55 %' : '32 wk. at 70%, then 25 wk. at 55%'}
+                  base={lang === 'fr' ? '32 sem. : 7 à 70 % + 25 à 55 %' : '32 wk.: 7 at 70% + 25 at 55%'}
                   special={lang === 'fr' ? '25 sem. à 75 %' : '25 wk. at 75%'}
-                  fed={formatDuration(canada.parental?.durationMonths?.total ?? null, lang)}
+                  fed={lang === 'fr' ? '35 sem. à 55 % ou 61 sem. à 33 % (maximum individuel)' : '35 wk. at 55% or 61 wk. at 33% (individual maximum)'}
                 />
                 <CompareRow
                   label={lang === 'fr' ? 'Délai de carence' : 'Waiting period'}
@@ -215,17 +218,19 @@ export function SubnationalPage({ countries }: Props) {
                   fed={lang === 'fr' ? 'Adhésion volontaire' : 'Voluntary opt-in'}
                   highlight
                 />
-                <CompareRow
-                  label={lang === 'fr' ? 'Plafond assurable (2025)' : 'Insurable ceiling (2025)'}
-                  base="94 000 $"
-                  special="94 000 $"
-                  fed="65 700 $"
-                />
+                {ceilings && (
+                  <CompareRow
+                    label={lang === 'fr' ? `Revenu maximal assurable (${year})` : `Maximum insurable earnings (${year})`}
+                    base={ceilings[0]}
+                    special={ceilings[0]}
+                    fed={ceilings[1]}
+                  />
+                )}
                 <CompareRow
                   label={lang === 'fr' ? 'Bonus partage parental' : 'Parental sharing bonus'}
                   base={lang === 'fr' ? '+4 sem. si chaque parent prend ≥ 8 sem.' : '+4 wk. if each parent takes ≥8 wk.'}
                   special={lang === 'fr' ? '+3 sem. si chaque parent prend ≥ 6 sem.' : '+3 wk. if each parent takes ≥6 wk.'}
-                  fed={lang === 'fr' ? 'Aucun' : 'None'}
+                  fed={lang === 'fr' ? '+5 sem. au standard ou +8 au prolongé si partage admissible' : '+5 wk. standard or +8 wk. extended with eligible sharing'}
                   highlight
                 />
               </tbody>
@@ -374,7 +379,7 @@ function EntityCard({ entity, countryName, lang, t, isQuebec }: {
             <LeaveChip
               label={lang === 'fr' ? 'Parental' : 'Parental'}
               duration={formatDuration(entity.parental.durationMonths?.total ?? null, lang)}
-              rate={entity.parental.paymentRate}
+              rate={isQuebec ? undefined : entity.parental.paymentRate}
               color="amber"
             />
           )}

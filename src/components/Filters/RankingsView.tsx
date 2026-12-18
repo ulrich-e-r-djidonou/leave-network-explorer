@@ -80,6 +80,7 @@ export function RankingsView({ countries, onCountryClick }: Props) {
             ? getTotalWellPaidMonths(c)
             : getIndicatorValue(c, metric as MapIndicator) ?? 0,
       }))
+      .filter((r): r is { country: Country; value: number } => r.value !== null)
       .sort((a, b) => b.value - a.value)
       .slice(0, showTop);
   }, [countries, allEntities, metric, region, showTop, includeSubnational]);

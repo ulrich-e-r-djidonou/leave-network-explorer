@@ -7,8 +7,8 @@
     "editors": "Dobrotić, I., Arnalds, Á. A., Kaufman, G., Koslowski, A., Moss, P. and Valentova, M.",
     "totalCountries": 53,
     "changesPeriod": "2025/26",
-    "provisionalNote_fr": "Édition 2026 provisoire, en cours de vérification.",
-    "provisionalNote_en": "Provisional 2026 edition, under review."
+    "provisionalNote_fr": "Données 2026 provisoires. Corrections ciblées d’après le PDF officiel; certains pays utilisent encore des périmètres différents. Les classements ne sont pas harmonisés.",
+    "provisionalNote_en": "2026 provisional data. Targeted corrections based on the official PDF; definitions still vary by country. Rankings are not harmonised."
   },
   "countries": [
     {
@@ -924,7 +924,8 @@
         "flexPartTime": false,
         "flexBlocks": false,
         "additionalForMultiple": false,
-        "fundingSource": "Employment Insurance (EI) premiums from employers and employees"
+        "fundingSource": "Employment Insurance (EI) premiums from employers and employees",
+        "notes": "Federal EI: up to 15 paid weeks at 55%. The comparative table (postnatal indicator) reports 3.5 months total, 3.3 paid. See the Canada–Quebec comparison for the statutory benefit."
       },
       "paternity": {
         "exists": false,
@@ -944,21 +945,22 @@
       "parental": {
         "exists": true,
         "durationMonths": {
-          "total": 15.8,
+          "total": 8.1,
           "paid": 8.1,
           "wellPaid": 0
         },
         "entitlementType": "family",
         "motherQuotaMonths": null,
         "fatherQuotaMonths": null,
-        "sharedPortionMonths": 8.1,
+        "sharedPortionMonths": null,
         "transferable": true,
         "paymentRate": 55,
         "paymentType": "earnings-related",
         "ceiling": true,
         "flexPartTime": false,
         "flexBlocks": false,
-        "fundingSource": "Employment Insurance (EI) premiums from employers and employees"
+        "fundingSource": "Employment Insurance (EI) premiums from employers and employees",
+        "notes": "The numeric comparison uses the standard individual cap: 35 weeks at 55% (~8.1 months); the extended individual cap is 61 weeks at 33% (~14.2 months). With eligible sharing: 40 weeks total standard or 69 extended. Table 4 presents both options as a range."
       },
       "childcareLeave": {
         "exists": false,
@@ -1008,9 +1010,9 @@
             "paymentRateDetail": "Basic plan: 70% for 18 weeks; Special plan: 75% for 15 weeks",
             "paymentType": "earnings-related",
             "ceiling": true,
-            "ceilingDetail": "CAD 98,000/year maximum insurable earnings (2025)",
+            "ceilingDetail": "CAD 103,000 maximum annual insurable earnings (2026)",
             "obligatory": false,
-            "notes": "No waiting period (unlike federal EI which has 1-week waiting period). Self-employed automatically covered. Period can be taken up to 16 weeks before birth. Since Jan 2021 leave period extended to 20 weeks."
+            "notes": "Basic plan: 18 weeks at 70%; special plan: 15 weeks at 75%. No waiting period. The post-birth claiming window is not an increase in the number of paid weeks."
           },
           "paternity": {
             "exists": true,
@@ -1032,12 +1034,12 @@
             "durationMonths": {
               "total": 7.4,
               "paid": 7.4,
-              "wellPaid": 5.3
+              "wellPaid": 5.8
             },
             "durationWeeksDetail": "Basic plan: 32 weeks (7 at 70% + 25 at 55%); Special plan: 25 weeks at 75%",
-            "paymentRate": 55,
+            "paymentRate": null,
             "paymentRateDetail": "Basic: 7 weeks at 70% then 25 weeks at 55%; Special: 25 weeks at 75%. Additional sharing bonus: Basic +4 weeks at 55% if each parent takes 8+ weeks; Special +3 weeks at 75% if each parent takes 6+ weeks",
-            "paymentType": "earnings-related",
+            "paymentType": "mixed",
             "ceiling": true,
             "obligatory": false,
             "entitlementType": "family",
@@ -1050,9 +1052,9 @@
               "special": 43,
               "specialIfShared": 46
             },
-            "notes": "Total includes maternity + paternity + parental. Low-income supplement can raise benefit to 85-100% of individual income. Benefits can be combined with work income."
+            "notes": "Basic plan: 32 weeks (7 at 70%, then 25 at 55%). Special plan: 25 weeks at 75% (5.8 well-paid months in Table 4). Base/special totals, including maternity and paternity: 55/43 weeks; 59/46 if the sharing bonus applies. The 7.4-month duration is the basic option."
           },
-          "notes": "Quebec operates QPIP independently from federal EI. Key differences: lower eligibility threshold (CAD 2,000 vs 600 hours), no waiting period, higher payment rates, dedicated paternity leave, self-employed automatically covered, higher insurable earnings ceiling (CAD 98,000 vs CAD 65,700). Additional provisions for single parents (+5 weeks basic/+3 weeks special), multiple births (+5 weeks to each parent basic/+3 weeks special), and adoption."
+          "notes": "The Quebec Parental Insurance Plan (QPIP) is separate from federal EI. Maximum annual insurable earnings (2026): Quebec CAD 103,000; federal EI CAD 68,900. See the separate plans and conditions listed above."
         }
       ],
       "pensionRights": {
@@ -1176,9 +1178,9 @@
       "maternity": {
         "exists": true,
         "durationMonths": {
-          "total": 2.3,
-          "paid": 2.3,
-          "wellPaid": 2.3
+          "total": 3.26,
+          "paid": 3.26,
+          "wellPaid": 3.26
         },
         "paymentRate": 100,
         "paymentType": "earnings-related",
@@ -1188,7 +1190,8 @@
         "flexPartTime": false,
         "flexBlocks": false,
         "additionalForMultiple": true,
-        "fundingSource": "Maternity Insurance Fund and/or work units"
+        "fundingSource": "Maternity Insurance Fund and/or work units",
+        "notes": "National statutory total: 98 calendar days (15 prenatal + 83 postnatal), or about 3.26 total months. Table 2 reports only the postnatal portion: 2.8 months. Provincial supplements not included."
       },
       "paternity": {
         "exists": false,
@@ -2554,7 +2557,7 @@
         "exists": true,
         "durationMonths": {
           "total": 36,
-          "paid": 6,
+          "paid": 12,
           "wellPaid": 0
         },
         "entitlementType": "individual",
@@ -2568,11 +2571,11 @@
         "flexPartTime": true,
         "flexBlocks": false,
         "fundingSource": "Family Allowance funds (CAFs), financed by employer contributions (5.4% of gross wages)",
-        "notes": "PreParE (flat-rate EUR 456/mois). 1er enfant : 6 mois par parent (12 mois couple). 2e enfant+ : 24 mois par parent (36 mois couple, partage obligatoire). Table 3 LPRN base sur 1er enfant.",
+        "notes": "First child: 6 paid months per parent, up to 12 per couple; Table 4 uses the latter. The PreParE payment is flat-rate. For a subsequent child, different rules apply.",
         "birthOrderVariation": {
           "exists": true,
-          "details_en": "PreParE payment duration varies by birth order: 6 months per parent (1st child) / 24 months per parent (2nd child and above, mandatory sharing between parents). The JSON stores the 1st-child value (6 months) as the international comparison base per Table 3 LPRN.",
-          "details_fr": "La durée du versement du PreParE varie selon le rang de naissance : 6 mois par parent (1er enfant) / 24 mois par parent (2e enfant et plus, partage obligatoire entre parents). Le JSON stocke la valeur 1er enfant (6 mois) comme base de comparaison internationale conformément à la Table 3 du LPRN."
+          "details_en": "First child: 6 paid months per parent, up to 12 per couple (Table 4 unit). Different rules apply for subsequent children.",
+          "details_fr": "Premier enfant : 6 mois payés par parent, 12 par couple (unité du tableau 4). À partir du deuxième enfant, les durées dépendent du partage et de la situation familiale."
         }
       },
       "childcareLeave": {
@@ -3648,22 +3651,22 @@
       "parental": {
         "exists": true,
         "durationMonths": {
-          "total": 12,
-          "paid": 12,
-          "wellPaid": 12
+          "total": 24,
+          "paid": 24,
+          "wellPaid": 24
         },
         "entitlementType": "individual",
         "motherQuotaMonths": 12,
         "fatherQuotaMonths": 12,
         "sharedPortionMonths": 0,
         "transferable": false,
-        "paymentRate": 80,
+        "paymentRate": null,
         "paymentType": "earnings-related",
         "ceiling": true,
         "flexPartTime": true,
         "flexBlocks": true,
         "fundingSource": "Employment Insurance Fund",
-        "notes": "1 year per parent + 6 bonus months if both take 3+ months. Months 1-3: 100% (ceiling KRW 2,500,000). Months 4-6: 100% (ceiling KRW 2,000,000). Months 7+: 80% (ceiling KRW 1,600,000). 6+6 scheme boosts ceiling to KRW 4,500,000 if both parents take leave for child under 18 months. Single parents get higher ceilings."
+        "notes": "Table 4 compares the baseline entitlement per couple: 12 months per parent (24 total). A conditional extension may apply. Benefits have different rates and ceilings over time; a single replacement rate is not reported for the full period."
       },
       "childcareLeave": {
         "exists": false,
@@ -4654,22 +4657,22 @@
       "federal": false,
       "subnationalVariations": [],
       "maternity": {
-        "exists": true,
+        "exists": false,
         "durationMonths": {
-          "total": 6,
-          "paid": 6,
+          "total": 0,
+          "paid": 0,
           "wellPaid": 0
         },
-        "paymentRate": 100,
-        "paymentType": "earnings-related",
-        "ceiling": true,
+        "paymentRate": null,
+        "paymentType": null,
+        "ceiling": false,
         "obligatory": false,
         "transferable": true,
         "flexPartTime": false,
         "flexBlocks": false,
         "additionalForMultiple": false,
-        "fundingSource": "General taxation",
-        "notes": "Called 'Primary carer leave'. 26 weeks paid at 100% of earnings with low ceiling (NZD 754.87/week, below minimum wage). Transferable to partner/spouse. Keeping-in-touch days available (64 hours from 28 days after birth)."
+        "fundingSource": null,
+        "notes": "Primary carer leave is counted under parental leave in Table 4 (no separate maternity category)."
       },
       "paternity": {
         "exists": true,
@@ -4691,7 +4694,7 @@
         "exists": true,
         "durationMonths": {
           "total": 12,
-          "paid": 0,
+          "paid": 6,
           "wellPaid": 0
         },
         "entitlementType": "family",
@@ -4699,13 +4702,13 @@
         "fatherQuotaMonths": null,
         "sharedPortionMonths": 12,
         "transferable": true,
-        "paymentRate": 0,
-        "paymentType": "unpaid",
-        "ceiling": false,
+        "paymentRate": null,
+        "paymentType": "earnings-related",
+        "ceiling": true,
         "flexPartTime": false,
         "flexBlocks": true,
-        "fundingSource": null,
-        "notes": "Called 'Extended leave'. 6 or 12 months after birth (depending on service length), including primary carer leave. Family entitlement, shareable. Can be taken in blocks or consecutively."
+        "fundingSource": "Government-funded payments, administered by Inland Revenue",
+        "notes": "Up to 12 months of leave, including 26 weeks of capped primary-carer payments. The comparative report counts 6 paid months under parental leave and does not count them again as maternity leave. No comparable replacement rate is shown."
       },
       "childcareLeave": {
         "exists": false,
@@ -4786,21 +4789,22 @@
       "parental": {
         "exists": true,
         "durationMonths": {
-          "total": 14.2,
-          "paid": 14.2,
-          "wellPaid": 14.2
+          "total": 13.5,
+          "paid": 13.5,
+          "wellPaid": 13.5
         },
         "entitlementType": "mixed",
-        "motherQuotaMonths": 3.5,
-        "fatherQuotaMonths": 3.5,
-        "sharedPortionMonths": 3.7,
+        "motherQuotaMonths": 4.42,
+        "fatherQuotaMonths": 4.42,
+        "sharedPortionMonths": 4.7,
         "transferable": false,
-        "paymentRate": 100,
+        "paymentRate": 80,
         "paymentType": "earnings-related",
         "ceiling": true,
         "flexPartTime": true,
         "flexBlocks": true,
-        "fundingSource": "General taxation via National Insurance Scheme"
+        "fundingSource": "General taxation via National Insurance Scheme",
+        "notes": "Table 4: 13.5 postnatal months for the extended option at 80%. Norway offers 61 weeks and 1 day at 80% or 49 weeks at 100%, including 3 prenatal weeks. For the extended option, the quotas are 19 weeks per parent and the shared period is 20 weeks and 1 day (assuming both are eligible)."
       },
       "childcareLeave": {
         "exists": true,
@@ -5975,9 +5979,9 @@
       "paternity": {
         "exists": true,
         "durationMonths": {
-          "total": 0.33,
-          "paid": 0.33,
-          "wellPaid": 0.33
+          "total": 0.47,
+          "paid": 0.47,
+          "wellPaid": 0.47
         },
         "paymentRate": 77.6,
         "paymentType": "earnings-related",
@@ -5985,12 +5989,13 @@
         "obligatory": false,
         "flexPartTime": false,
         "flexBlocks": false,
-        "fundingSource": "Swedish Social Insurance Agency financed by employer statutory contributions (2.6% of all employees' salary for parental insurance)"
+        "fundingSource": "Swedish Social Insurance Agency financed by employer statutory contributions (2.6% of all employees' salary for parental insurance)",
+        "notes": "10 working days (2 weeks in the comparative table, around 0.47 months)."
       },
       "parental": {
         "exists": true,
         "durationMonths": {
-          "total": 16,
+          "total": 18,
           "paid": 16,
           "wellPaid": 13
         },
@@ -5999,12 +6004,13 @@
         "fatherQuotaMonths": 3,
         "sharedPortionMonths": 10,
         "transferable": true,
-        "paymentRate": 77.6,
+        "paymentRate": null,
         "paymentType": "mixed",
         "ceiling": true,
         "flexPartTime": true,
         "flexBlocks": true,
-        "fundingSource": "Swedish Social Insurance Agency. 195 days at 77.6% earnings (up to SEK588,000/year) + 45 days flat-rate SEK180/day per parent."
+        "fundingSource": "Swedish Social Insurance Agency. 195 days at 77.6% earnings (up to SEK588,000/year) + 45 days flat-rate SEK180/day per parent.",
+        "notes": "Table 4: 18 months total, 16 paid, 13 well-paid. The benefit combines 390 days linked to earnings and 90 flat-rate days; no single rate describes the whole period."
       },
       "childcareLeave": {
         "exists": false,

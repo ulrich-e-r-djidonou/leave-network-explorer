@@ -30,8 +30,10 @@ describe('diffEditions (2026 contre 2025)', () => {
     ]));
   });
 
-  it('ignore les pays sans différence sur les champs suivis', () => {
-    expect(changesOf('FR')).toEqual([]);
+  it('rend visible la correction d’unité pour la France sans l’appeler une réforme', () => {
+    expect(changesOf('FR')).toEqual([
+      expect.objectContaining({ field: expect.objectContaining({ path: 'parental.durationMonths.paid' }), before: 6, after: 12 }),
+    ]);
   });
 
   it('compte autant de valeurs que de lignes', () => {

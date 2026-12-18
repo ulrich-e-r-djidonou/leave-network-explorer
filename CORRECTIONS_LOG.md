@@ -185,3 +185,14 @@ La construction de l'edition 2026 (`scripts/edition2026/`) a confronte les fiche
 
 Aucune correction n'est appliquee a l'edition 2025 ni a l'edition 2026 : l'edition 2026 reprend les valeurs 2025 quand la source ne change pas, pour ne pas simuler de reforme. La liste complete, avec justification sourcee et valeur proposee pour les deux editions, est dans `scripts/edition2026/ecarts_declares_2026.json` et a la fin de `scripts/edition2026/CONTROLE_2026.md`.
 
+
+## Édition provisoire 2026 · vérification du 17 décembre 2026
+
+Référence : [International Review 2026, PDF officiel intégral](https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf).
+Les pages ci-dessous sont les numéros affichés dans le lecteur PDF.
+
+- Québec et Canada, p. 21–22 et 112–113 : 32 semaines RQAP de base (7 à 70 %, 25 à 55 %); 25 à 75 % au particulier; 5,8 mois bien payés pour cette option. Le régime fédéral standard est l’option numérique de 8,1 mois, pas l’option prolongée; afficher séparément les maxima fédéraux (35/61 individuels, 40/69 partagés). Québec 103 000 $ et fédéral 68 900 $ sont les plafonds de 2026, malgré le libellé « 2025 » dans le PDF; voir les sources gouvernementales.
+- Suède, p. 17, 25, 514–516 : 2 semaines de paternité et 18/16/13 mois parental (total/payé/bien payé). Pas de taux unique pour l’ensemble du parental.
+- Norvège, p. 24 et 404 : 13,5 mois postnataux à 80 %, pas la durée longue assortie de 100 %. Nouvelle-Zélande, p. 13, 24 et 394–400 : les 6 mois rémunérés se comptent en parental, pas deux fois.
+- France, p. 22 : 12 mois payés par couple pour un premier enfant. Corée, p. 23 : 24 mois par couple; ne pas présenter 80 % comme taux constant. Chine, p. 12 et 144 : 98 jours au total et 83 après naissance; ce sont deux mesures.
+- Source du site : `data/countries-2026.json` et copie publique identique; les corrections sont conservées à la régénération. Le comparatif, les réponses intégrées et l’ETP ont été mis à jour. Un ETP non calculable n’est ni un zéro ni classé. Le passage de 6 à 12 mois (France) est une correction d’unité, pas une réforme.

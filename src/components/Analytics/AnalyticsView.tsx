@@ -69,7 +69,7 @@ export function AnalyticsView({ countries, onCountryClick }: Props) {
       generosity: getGenerosityScore(c),
       region: c.region,
       iso2: c.iso2,
-    }));
+    })).filter((p): p is ScatterPoint => p.generosity !== null);
   }, [countries, lang]);
 
   const filteredData = useMemo(() => {

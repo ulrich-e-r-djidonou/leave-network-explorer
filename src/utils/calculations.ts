@@ -77,18 +77,17 @@ export function getGenderEqualityScore(country: Country): number | null {
  * For flat-rate benefits the replacement rate should already be expressed
  * relative to median earnings in the source data.
  */
-export function getGenerosityScore(country: Country): number {
-  const fte = (months: number | null | undefined, rate: number | null | undefined) => {
-    if (!months || !rate) return 0;
-    return months * (rate / 100);
-  };
+export function getGenerosityScore(country: Country): number | null {
   let total = 0;
-  if (country.maternity?.exists)
-    total += fte(country.maternity.durationMonths?.paid, country.maternity.paymentRate);
-  if (country.paternity?.exists)
-    total += fte(country.paternity.durationMonths?.paid, country.paternity.paymentRate);
-  if (country.parental?.exists)
-    total += fte(country.parental.durationMonths?.paid, country.parental.paymentRate);
+  for (const policy of [country.maternity, country.paternity, country.parental]) {
+    if (!policy?.exists) continue;
+    const months = policy.durationMonths?.paid;
+    if (months == null) return null;
+    if (months === 0) continue;
+    const rate = policy.paymentRate;
+    if (rate == null || policy.paymentType === 'mixed' || policy.paymentType === 'flat-rate') return null;
+    total += months * rate / 100;
+  }
   return Math.round(total * 10) / 10;
 }
 

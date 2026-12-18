@@ -281,7 +281,7 @@ function rankingResponse(
   direction: 'top' | 'bottom',
   lang: Lang,
 ): string {
-  const getValue = (c: Country): number => {
+  const getValue = (c: Country): number | null => {
     switch (leaveType) {
       case 'maternity':
         return c.maternity?.durationMonths?.total ?? 0;
@@ -298,13 +298,12 @@ function rankingResponse(
     }
   };
 
-  const sorted = [...countries].sort((a, b) =>
-    direction === 'top'
-      ? getValue(b) - getValue(a)
-      : getValue(a) - getValue(b),
-  );
+  const sorted = countries
+    .map((country) => ({ country, value: getValue(country) }))
+    .filter((r): r is { country: Country; value: number } => r.value !== null)
+    .sort((a, b) => direction === 'top' ? b.value - a.value : a.value - b.value);
 
-  const top5 = sorted.slice(0, 5);
+  const top5 = sorted.slice(0, 5).map((r) => r.country);
 
   const typeLabels: Record<string, Record<Lang, string>> = {
     maternity: { fr: 'cong\u00e9 maternit\u00e9 (total)', en: 'maternity leave (total)' },
@@ -329,7 +328,7 @@ function rankingResponse(
 
   top5.forEach((c, i) => {
     const val =
-      leaveType === 'generosity' || leaveType === 'gender'
+      leaveType === 'gender'
         ? `${getValue(c)}/100`
         : fmtVal(getValue(c), lang);
     lines.push(`${i + 1}. ${c.name} — ${val}`);
@@ -356,52 +355,15 @@ function quebecResponse(countries: Country[], lang: Lang): string {
 
   const lines: string[] = [];
 
-  if (lang === 'fr') {
-    lines.push('-- Qu\u00e9bec (RQAP) vs Canada (f\u00e9d\u00e9ral / AE) --');
-    lines.push('');
-    lines.push('Le RQAP (R\u00e9gime qu\u00e9b\u00e9cois d\u2019assurance parentale) offre des');
-    lines.push('prestations plus g\u00e9n\u00e9reuses que le r\u00e9gime f\u00e9d\u00e9ral d\u2019AE.');
-    lines.push('');
-    lines.push('Canada (f\u00e9d\u00e9ral) :');
-    lines.push(`  Maternit\u00e9 : ${fmtVal(canada.maternity?.durationMonths?.total, lang)} \u00e0 ${fmtRate(canada.maternity?.paymentRate)}`);
-    lines.push(`  Paternit\u00e9 : ${fmtVal(canada.paternity?.durationMonths?.total, lang)} \u00e0 ${fmtRate(canada.paternity?.paymentRate)}`);
-    lines.push(`  Parental : ${fmtVal(canada.parental?.durationMonths?.total, lang)} \u00e0 ${fmtRate(canada.parental?.paymentRate)}`);
-  } else {
-    lines.push('-- Quebec (QPIP) vs Canada (federal / EI) --');
-    lines.push('');
-    lines.push('The QPIP (Quebec Parental Insurance Plan) provides more');
-    lines.push('generous benefits than the federal EI regime.');
-    lines.push('');
-    lines.push('Canada (federal):');
-    lines.push(`  Maternity: ${fmtVal(canada.maternity?.durationMonths?.total, lang)} at ${fmtRate(canada.maternity?.paymentRate)}`);
-    lines.push(`  Paternity: ${fmtVal(canada.paternity?.durationMonths?.total, lang)} at ${fmtRate(canada.paternity?.paymentRate)}`);
-    lines.push(`  Parental: ${fmtVal(canada.parental?.durationMonths?.total, lang)} at ${fmtRate(canada.parental?.paymentRate)}`);
-  }
-
+  lines.push(lang === 'fr' ? 'Québec (RQAP) et Canada hors Québec (AE)' : 'Quebec (QPIP) and Canada outside Quebec (EI)');
+  lines.push(lang === 'fr'
+    ? 'AE : maternité jusqu’à 15 semaines à 55 %. Parental : jusqu’à 35 semaines à 55 % ou 61 à 33 % par parent; 40 ou 69 au total si partage admissible. Pas de prestation distincte de paternité.'
+    : 'EI: maternity up to 15 weeks at 55%. Parental: up to 35 weeks at 55% or 61 at 33% for one parent; 40 or 69 combined with eligible sharing. No separate paternity benefit.');
   if (quebec) {
-    lines.push('');
-    if (lang === 'fr') {
-      lines.push('Qu\u00e9bec (RQAP) \u2014 diff\u00e9rences :');
-    } else {
-      lines.push('Quebec (QPIP) — differences:');
-    }
-    if (quebec.maternity?.durationMonths?.total !== undefined) {
-      lines.push(`  ${lang === 'fr' ? 'Maternit\u00e9' : 'Maternity'} : ${fmtVal(quebec.maternity.durationMonths.total, lang)} ${quebec.maternity.paymentRate ? `\u00e0 ${fmtRate(quebec.maternity.paymentRate)}` : ''}`);
-    }
-    if (quebec.paternity?.durationMonths?.total !== undefined) {
-      lines.push(`  ${lang === 'fr' ? 'Paternit\u00e9' : 'Paternity'} : ${fmtVal(quebec.paternity.durationMonths.total, lang)} ${quebec.paternity.paymentRate ? `\u00e0 ${fmtRate(quebec.paternity.paymentRate)}` : ''}`);
-    }
-    if (quebec.parental?.durationMonths?.total !== undefined) {
-      lines.push(`  ${lang === 'fr' ? 'Parental' : 'Parental'} : ${fmtVal(quebec.parental.durationMonths.total, lang)} ${quebec.parental.paymentRate ? `\u00e0 ${fmtRate(quebec.parental.paymentRate)}` : ''}`);
-    }
-    if (quebec.notes) {
-      lines.push('');
-      lines.push(`Note: ${quebec.notes}`);
-    }
-    if (quebec.details) {
-      lines.push('');
-      lines.push(`${lang === 'fr' ? 'D\u00e9tails' : 'Details'} : ${quebec.details}`);
-    }
+    lines.push(lang === 'fr'
+      ? 'RQAP de base : maternité 18 semaines et paternité 5 à 70 %; parental 32 semaines, dont 7 à 70 % et 25 à 55 %. Régime particulier : 15, 3 et 25 semaines à 75 %, respectivement.'
+      : 'Basic QPIP: maternity 18 weeks and paternity 5 at 70%; parental 32 weeks, 7 at 70% and 25 at 55%. Special plan: 15, 3 and 25 weeks at 75%, respectively.');
+    lines.push(lang === 'fr' ? 'Le bonus de partage du RQAP est de 4 ou 3 semaines selon le régime.' : 'The QPIP sharing bonus is 4 or 3 weeks, depending on the plan.');
   } else {
     lines.push('');
     lines.push(

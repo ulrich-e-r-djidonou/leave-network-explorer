@@ -67,7 +67,7 @@ export function exportToCSV(countries: Country[], filename = "leave_network_data
     c.parental?.transferable ? "Oui" : "Non",
     c.parental?.flexPartTime ? "Oui" : "Non",
     getTotalLeaveMonths(c),
-    getGenerosityScore(c),
+    getGenerosityScore(c) ?? 'N/A',
     getGenderEqualityScore(c) ?? "N/A",
     c.otherMeasures?.sickChildLeave?.daysPerYear ?? "",
     c.otherMeasures?.flexibleWork?.rightToRequest ? "Oui" : "Non",

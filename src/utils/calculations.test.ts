@@ -157,3 +157,19 @@ describe('getTotalLeaveMonths', () => {
     expect(getTotalLeaveMonths(c)).toBe(40.5);
   });
 });
+
+describe('Durées et taux non comparables', () => {
+  const c = {
+    maternity: { exists: false },
+    paternity: { exists: false },
+    parental: { exists: true, durationMonths: { paid: 6 }, paymentType: 'flat-rate', paymentRate: null },
+  } as unknown as import('../types').Country;
+
+  it('ne transforme pas un forfait rémunéré en zéro ETP', () => {
+    expect(getGenerosityScore(c)).toBeNull();
+  });
+
+  it('n’applique pas un taux partiel à un régime mixte', () => {
+    expect(getGenerosityScore({ ...c, parental: { ...c.parental, paymentType: 'mixed', paymentRate: 77.6 } })).toBeNull();
+  });
+});

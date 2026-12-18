@@ -24,3 +24,11 @@ npx vitest run
 ```
 
 Le contrôle sort avec le code 1 à la moindre erreur.
+
+## Corrections ciblées sur le rapport officiel intégral
+
+Le fichier versionné `corrections_rapport_2026.json` contient les valeurs retenues, leurs
+justifications et les liens vers les pages du rapport intégral. Le constructeur l'applique
+après le calcul initial et enregistre chaque champ dans la provenance. Les copies de
+diffusion représentent l'édition 2026, toujours provisoire; les fichiers sources du réseau
+et le fichier de données 2025 ne sont pas modifiés. Voir aussi le journal des corrections.

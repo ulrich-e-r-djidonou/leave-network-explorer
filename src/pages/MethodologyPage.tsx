@@ -42,6 +42,18 @@ export function MethodologyPage() {
         </p>
       </div>
 
+      <Card>
+        <SectionTitle>{isFr ? "Lire les chiffres de 2026" : "Reading the 2026 figures"}</SectionTitle>
+        <p className="text-sm text-slate-700 dark:text-slate-300">
+          {isFr
+            ? "L’édition 2026 reste provisoire. Les durées peuvent inclure la période prénatale ou ne couvrir que la période postnatale, et être exprimées par parent ou par couple. Ne pas interpréter les classements comme des comparaisons entièrement harmonisées."
+            : "The 2026 edition remains provisional. Durations may include prenatal leave or cover only postnatal leave, and may be measured per parent or per couple. Rankings are not fully harmonised comparisons."}
+        </p>
+        <a className="underline text-teal-700 dark:text-teal-300" href="https://leavenetwork.org/annual-review-reports/annual-review-2026" target="_blank" rel="noreferrer">
+          {isFr ? "Rapport officiel 2026 et tableaux sources" : "Official 2026 report and source tables"}
+        </a>
+      </Card>
+
       {/* Section 1 : Indice de générosité (ETP) */}
       <Card>
         <SectionTitle>
@@ -88,8 +100,8 @@ export function MethodologyPage() {
           <ul className="text-xs text-slate-600 dark:text-slate-400 space-y-1.5 list-disc pl-4 leading-relaxed">
             <li>
               {isFr
-                ? "Pour les pays offrant un forfait fixe, le taux de remplacement est calculé par rapport au revenu médian 2025 du pays, en supposant une semaine de 39 heures (Ray et al., 2010)."
-                : "For countries offering a flat-rate benefit, the replacement rate is calculated against the country's 2025 median income, assuming a 39-hour work week (Ray et al., 2010)."}
+                ? "Un forfait ou un régime mixte n’est pas assimilé à zéro. L’ETP n’est pas affiché lorsque les données ne permettent pas d’appliquer un taux comparable à toute la durée payée."
+                : "Flat-rate or mixed benefits are not treated as zero. FTE is not shown when the data do not support applying a comparable rate to the entire paid period."}
             </li>
             <li>
               {isFr

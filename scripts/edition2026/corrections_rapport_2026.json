@@ -1,0 +1,351 @@
+{
+  "metadata": {
+    "provisionalNote_fr": "Données 2026 provisoires. Corrections ciblées d’après le PDF officiel; certains pays utilisent encore des périmètres différents. Les classements ne sont pas harmonisés.",
+    "provisionalNote_en": "2026 provisional data. Targeted corrections based on the official PDF; definitions still vary by country. Rankings are not harmonised."
+  },
+  "valeurs": [
+    {
+      "entite": "CA-QC",
+      "champ": "parental.durationMonths.wellPaid",
+      "valeur": 5.8,
+      "justification": "Table 4, PDF p. 22; chapter Canada, PDF p. 112–113. Governments confirm ceilings for 2026.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=22"
+    },
+    {
+      "entite": "CA-QC",
+      "champ": "parental.paymentRate",
+      "valeur": null,
+      "justification": "Table 4, PDF p. 22; chapter Canada, PDF p. 112–113. Governments confirm ceilings for 2026.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=22"
+    },
+    {
+      "entite": "CA-QC",
+      "champ": "parental.paymentType",
+      "valeur": "mixed",
+      "justification": "Table 4, PDF p. 22; chapter Canada, PDF p. 112–113. Governments confirm ceilings for 2026.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=22"
+    },
+    {
+      "entite": "CA-QC",
+      "champ": "parental.notes",
+      "valeur": "Basic plan: 32 weeks (7 at 70%, then 25 at 55%). Special plan: 25 weeks at 75% (5.8 well-paid months in Table 4). Base/special totals, including maternity and paternity: 55/43 weeks; 59/46 if the sharing bonus applies. The 7.4-month duration is the basic option.",
+      "justification": "Table 4, PDF p. 22; chapter Canada, PDF p. 112–113. Governments confirm ceilings for 2026.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=22"
+    },
+    {
+      "entite": "CA-QC",
+      "champ": "maternity.ceilingDetail",
+      "valeur": "CAD 103,000 maximum annual insurable earnings (2026)",
+      "justification": "Table 4, PDF p. 22; chapter Canada, PDF p. 112–113. Governments confirm ceilings for 2026.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=22"
+    },
+    {
+      "entite": "CA-QC",
+      "champ": "maternity.notes",
+      "valeur": "Basic plan: 18 weeks at 70%; special plan: 15 weeks at 75%. No waiting period. The post-birth claiming window is not an increase in the number of paid weeks.",
+      "justification": "Table 4, PDF p. 22; chapter Canada, PDF p. 112–113. Governments confirm ceilings for 2026.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=22"
+    },
+    {
+      "entite": "CA-QC",
+      "champ": "notes",
+      "valeur": "The Quebec Parental Insurance Plan (QPIP) is separate from federal EI. Maximum annual insurable earnings (2026): Quebec CAD 103,000; federal EI CAD 68,900. See the separate plans and conditions listed above.",
+      "justification": "Table 4, PDF p. 22; chapter Canada, PDF p. 112–113. Governments confirm ceilings for 2026.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=22"
+    },
+    {
+      "entite": "CA",
+      "champ": "maternity.notes",
+      "valeur": "Federal EI: up to 15 paid weeks at 55%. The comparative table (postnatal indicator) reports 3.5 months total, 3.3 paid. See the Canada–Quebec comparison for the statutory benefit.",
+      "justification": "Table 4, PDF p. 21; Canada note PDF p. 112–113. Standard duration paired with standard rate.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=21"
+    },
+    {
+      "entite": "CA",
+      "champ": "parental.durationMonths",
+      "valeur": {
+        "total": 8.1,
+        "paid": 8.1,
+        "wellPaid": 0
+      },
+      "justification": "Table 4, PDF p. 21; Canada note PDF p. 112–113. Standard duration paired with standard rate.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=21"
+    },
+    {
+      "entite": "CA",
+      "champ": "parental.sharedPortionMonths",
+      "valeur": null,
+      "justification": "Table 4, PDF p. 21; Canada note PDF p. 112–113. Standard duration paired with standard rate.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=21"
+    },
+    {
+      "entite": "CA",
+      "champ": "parental.notes",
+      "valeur": "The numeric comparison uses the standard individual cap: 35 weeks at 55% (~8.1 months); the extended individual cap is 61 weeks at 33% (~14.2 months). With eligible sharing: 40 weeks total standard or 69 extended. Table 4 presents both options as a range.",
+      "justification": "Table 4, PDF p. 21; Canada note PDF p. 112–113. Standard duration paired with standard rate.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=21"
+    },
+    {
+      "entite": "SE",
+      "champ": "parental.durationMonths.total",
+      "valeur": 18,
+      "justification": "Table 4 PDF p. 25 and Table 3 PDF p. 17.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=25"
+    },
+    {
+      "entite": "SE",
+      "champ": "parental.paymentRate",
+      "valeur": null,
+      "justification": "Table 4 PDF p. 25 and Table 3 PDF p. 17.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=25"
+    },
+    {
+      "entite": "SE",
+      "champ": "paternity.durationMonths",
+      "valeur": {
+        "total": 0.47,
+        "paid": 0.47,
+        "wellPaid": 0.47
+      },
+      "justification": "Table 4 PDF p. 25 and Table 3 PDF p. 17.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=25"
+    },
+    {
+      "entite": "SE",
+      "champ": "paternity.notes",
+      "valeur": "10 working days (2 weeks in the comparative table, around 0.47 months).",
+      "justification": "Table 4 PDF p. 25 and Table 3 PDF p. 17.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=25"
+    },
+    {
+      "entite": "SE",
+      "champ": "parental.notes",
+      "valeur": "Table 4: 18 months total, 16 paid, 13 well-paid. The benefit combines 390 days linked to earnings and 90 flat-rate days; no single rate describes the whole period.",
+      "justification": "Table 4 PDF p. 25 and Table 3 PDF p. 17.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=25"
+    },
+    {
+      "entite": "NO",
+      "champ": "parental.durationMonths",
+      "valeur": {
+        "total": 13.5,
+        "paid": 13.5,
+        "wellPaid": 13.5
+      },
+      "justification": "Table 4 PDF p. 24; Norway chapter p. 404–405 (PDF).",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=24"
+    },
+    {
+      "entite": "NO",
+      "champ": "parental.paymentRate",
+      "valeur": 80,
+      "justification": "Table 4 PDF p. 24; Norway chapter p. 404–405 (PDF).",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=24"
+    },
+    {
+      "entite": "NO",
+      "champ": "parental.motherQuotaMonths",
+      "valeur": 4.42,
+      "justification": "Table 4 PDF p. 24; Norway chapter p. 404–405 (PDF).",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=24"
+    },
+    {
+      "entite": "NO",
+      "champ": "parental.fatherQuotaMonths",
+      "valeur": 4.42,
+      "justification": "Table 4 PDF p. 24; Norway chapter p. 404–405 (PDF).",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=24"
+    },
+    {
+      "entite": "NO",
+      "champ": "parental.sharedPortionMonths",
+      "valeur": 4.7,
+      "justification": "Table 4 PDF p. 24; Norway chapter p. 404–405 (PDF).",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=24"
+    },
+    {
+      "entite": "NO",
+      "champ": "parental.notes",
+      "valeur": "Table 4: 13.5 postnatal months for the extended option at 80%. Norway offers 61 weeks and 1 day at 80% or 49 weeks at 100%, including 3 prenatal weeks. For the extended option, the quotas are 19 weeks per parent and the shared period is 20 weeks and 1 day (assuming both are eligible).",
+      "justification": "Table 4 PDF p. 24; Norway chapter p. 404–405 (PDF).",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=24"
+    },
+    {
+      "entite": "NZ",
+      "champ": "maternity.exists",
+      "valeur": false,
+      "justification": "Tables 2 and 4, PDF p. 13 and 24; national primary-carer entitlement.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=24"
+    },
+    {
+      "entite": "NZ",
+      "champ": "maternity.durationMonths",
+      "valeur": {
+        "total": 0,
+        "paid": 0,
+        "wellPaid": 0
+      },
+      "justification": "Tables 2 and 4, PDF p. 13 and 24; national primary-carer entitlement.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=24"
+    },
+    {
+      "entite": "NZ",
+      "champ": "maternity.paymentRate",
+      "valeur": null,
+      "justification": "Tables 2 and 4, PDF p. 13 and 24; national primary-carer entitlement.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=24"
+    },
+    {
+      "entite": "NZ",
+      "champ": "maternity.paymentType",
+      "valeur": null,
+      "justification": "Tables 2 and 4, PDF p. 13 and 24; national primary-carer entitlement.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=24"
+    },
+    {
+      "entite": "NZ",
+      "champ": "maternity.ceiling",
+      "valeur": false,
+      "justification": "Tables 2 and 4, PDF p. 13 and 24; national primary-carer entitlement.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=24"
+    },
+    {
+      "entite": "NZ",
+      "champ": "maternity.fundingSource",
+      "valeur": null,
+      "justification": "Tables 2 and 4, PDF p. 13 and 24; national primary-carer entitlement.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=24"
+    },
+    {
+      "entite": "NZ",
+      "champ": "maternity.notes",
+      "valeur": "Primary carer leave is counted under parental leave in Table 4 (no separate maternity category).",
+      "justification": "Tables 2 and 4, PDF p. 13 and 24; national primary-carer entitlement.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=24"
+    },
+    {
+      "entite": "NZ",
+      "champ": "parental.durationMonths",
+      "valeur": {
+        "total": 12,
+        "paid": 6,
+        "wellPaid": 0
+      },
+      "justification": "Tables 2 and 4, PDF p. 13 and 24; national primary-carer entitlement.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=24"
+    },
+    {
+      "entite": "NZ",
+      "champ": "parental.paymentRate",
+      "valeur": null,
+      "justification": "Tables 2 and 4, PDF p. 13 and 24; national primary-carer entitlement.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=24"
+    },
+    {
+      "entite": "NZ",
+      "champ": "parental.paymentType",
+      "valeur": "earnings-related",
+      "justification": "Tables 2 and 4, PDF p. 13 and 24; national primary-carer entitlement.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=24"
+    },
+    {
+      "entite": "NZ",
+      "champ": "parental.ceiling",
+      "valeur": true,
+      "justification": "Tables 2 and 4, PDF p. 13 and 24; national primary-carer entitlement.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=24"
+    },
+    {
+      "entite": "NZ",
+      "champ": "parental.fundingSource",
+      "valeur": "Government-funded payments, administered by Inland Revenue",
+      "justification": "Tables 2 and 4, PDF p. 13 and 24; national primary-carer entitlement.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=24"
+    },
+    {
+      "entite": "NZ",
+      "champ": "parental.notes",
+      "valeur": "Up to 12 months of leave, including 26 weeks of capped primary-carer payments. The comparative report counts 6 paid months under parental leave and does not count them again as maternity leave. No comparable replacement rate is shown.",
+      "justification": "Tables 2 and 4, PDF p. 13 and 24; national primary-carer entitlement.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=24"
+    },
+    {
+      "entite": "FR",
+      "champ": "parental.durationMonths.paid",
+      "valeur": 12,
+      "justification": "Table 4 PDF p. 22: first child, couple.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=22"
+    },
+    {
+      "entite": "FR",
+      "champ": "parental.notes",
+      "valeur": "First child: 6 paid months per parent, up to 12 per couple; Table 4 uses the latter. The PreParE payment is flat-rate. For a subsequent child, different rules apply.",
+      "justification": "Table 4 PDF p. 22: first child, couple.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=22"
+    },
+    {
+      "entite": "FR",
+      "champ": "parental.birthOrderVariation.details_fr",
+      "valeur": "Premier enfant : 6 mois payés par parent, 12 par couple (unité du tableau 4). À partir du deuxième enfant, les durées dépendent du partage et de la situation familiale.",
+      "justification": "Table 4 PDF p. 22: first child, couple.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=22"
+    },
+    {
+      "entite": "FR",
+      "champ": "parental.birthOrderVariation.details_en",
+      "valeur": "First child: 6 paid months per parent, up to 12 per couple (Table 4 unit). Different rules apply for subsequent children.",
+      "justification": "Table 4 PDF p. 22: first child, couple.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=22"
+    },
+    {
+      "entite": "KR",
+      "champ": "parental.durationMonths",
+      "valeur": {
+        "total": 24,
+        "paid": 24,
+        "wellPaid": 24
+      },
+      "justification": "Table 4 PDF p. 23: 24 months per couple; no uniform rate.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=23"
+    },
+    {
+      "entite": "KR",
+      "champ": "parental.paymentRate",
+      "valeur": null,
+      "justification": "Table 4 PDF p. 23: 24 months per couple; no uniform rate.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=23"
+    },
+    {
+      "entite": "KR",
+      "champ": "parental.paymentType",
+      "valeur": "earnings-related",
+      "justification": "Table 4 PDF p. 23: 24 months per couple; no uniform rate.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=23"
+    },
+    {
+      "entite": "KR",
+      "champ": "parental.notes",
+      "valeur": "Table 4 compares the baseline entitlement per couple: 12 months per parent (24 total). A conditional extension may apply. Benefits have different rates and ceilings over time; a single replacement rate is not reported for the full period.",
+      "justification": "Table 4 PDF p. 23: 24 months per couple; no uniform rate.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=23"
+    },
+    {
+      "entite": "CN",
+      "champ": "maternity.durationMonths",
+      "valeur": {
+        "total": 3.26,
+        "paid": 3.26,
+        "wellPaid": 3.26
+      },
+      "justification": "Table 2 PDF p. 12 (postnatal); China note PDF p. 144–145: 98 days national total.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=144"
+    },
+    {
+      "entite": "CN",
+      "champ": "maternity.notes",
+      "valeur": "National statutory total: 98 calendar days (15 prenatal + 83 postnatal), or about 3.26 total months. Table 2 reports only the postnatal portion: 2.8 months. Provincial supplements not included.",
+      "justification": "Table 2 PDF p. 12 (postnatal); China note PDF p. 144–145: 98 days national total.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=144"
+    }
+  ]
+}

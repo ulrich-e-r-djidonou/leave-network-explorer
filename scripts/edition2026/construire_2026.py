@@ -21,6 +21,7 @@ import sys
 from collections import Counter
 
 import lprn_sources as S
+from corrections_rapport import apply_corrections
 
 S.console_utf8()
 
@@ -489,6 +490,8 @@ def main():
     meta = dict(dec_json["metadata"])
     meta["totalCountries"] = len(pays26)
     sortie = {"metadata": meta, "countries": pays26}
+    apply_corrections(sortie, provenance=prov, previous=base)
+    revue[:] = [p for p in revue if p["statut"] == "revue"]
     texte = json.dumps(sortie, ensure_ascii=False, indent=2) + "\n"
     for chemin in ("data/countries-2026.json", "public/data/countries-2026.json"):
         (S.RACINE / chemin).write_text(texte, encoding="utf-8", newline="\n")

@@ -33,6 +33,9 @@ export function ChangesPage() {
         {previousYear !== null && (
           <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1 leading-relaxed">
             {t("changes_intro")}{" "}
+            {lang === 'fr'
+              ? "Un écart peut résulter d’une correction des données ou d’un changement d’unité, sans réforme. "
+              : "A difference can reflect a data correction or a change of unit without a policy reform. "}
             <Link to="/reforms" className="text-teal-700 dark:text-teal-400 font-medium hover:underline">
               {t("changes_see_reforms")}
             </Link>
