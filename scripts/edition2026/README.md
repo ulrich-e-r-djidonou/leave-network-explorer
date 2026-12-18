@@ -32,3 +32,5 @@ justifications et les liens vers les pages du rapport intégral. Le constructeur
 après le calcul initial et enregistre chaque champ dans la provenance. Les copies de
 diffusion représentent l'édition 2026, toujours provisoire; les fichiers sources du réseau
 et le fichier de données 2025 ne sont pas modifiés. Voir aussi le journal des corrections.
+
+L’édition 2026 est sélectionnée par défaut pour un nouveau visiteur. Son statut provisoire est conservé; 2025 reste sélectionnable et un choix déjà enregistré n’est pas forcé.

@@ -67,8 +67,12 @@ def c1_structure(d):
     ed = {e["year"]: e for e in d["years"]["years"]}
     if 2026 not in ed or ed[2026]["file"] != "countries-2026.json":
         err.append("years.json ne declare pas countries-2026.json")
-    elif ed[2026]["status"] == "provisional" and d["years"]["default"] == 2026:
-        err.append("une edition provisoire ne peut pas etre l'edition par defaut")
+    if d["years"].get("default") not in ed:
+        err.append("l'edition par defaut doit etre declaree")
+    elif d["years"]["default"] == 2026 and ed[2026]["status"] == "provisional":
+        notes = j26.get("metadata", {})
+        if not (notes.get("provisionalNote_fr") and notes.get("provisionalNote_en")):
+            err.append("l'edition provisoire par defaut doit conserver ses avertissements FR et EN")
     m = j26["metadata"]
     if m.get("year") != 2026 or m.get("totalCountries") != len(j26["countries"]) or len(j26["countries"]) != 53:
         err.append(f"metadonnees ou nombre de pays incorrects : {m.get('year')}, {m.get('totalCountries')}, {len(j26['countries'])}")
