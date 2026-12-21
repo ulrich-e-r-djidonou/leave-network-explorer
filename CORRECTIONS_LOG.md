@@ -196,3 +196,11 @@ Les pages ci-dessous sont les numéros affichés dans le lecteur PDF.
 - Norvège, p. 24 et 404 : 13,5 mois postnataux à 80 %, pas la durée longue assortie de 100 %. Nouvelle-Zélande, p. 13, 24 et 394–400 : les 6 mois rémunérés se comptent en parental, pas deux fois.
 - France, p. 22 : 12 mois payés par couple pour un premier enfant. Corée, p. 23 : 24 mois par couple; ne pas présenter 80 % comme taux constant. Chine, p. 12 et 144 : 98 jours au total et 83 après naissance; ce sont deux mesures.
 - Source du site : `data/countries-2026.json` et copie publique identique; les corrections sont conservées à la régénération. Le comparatif, les réponses intégrées et l’ETP ont été mis à jour. Un ETP non calculable n’est ni un zéro ni classé. Le passage de 6 à 12 mois (France) est une correction d’unité, pas une réforme.
+
+## Édition provisoire 2026 · contrôle du 21 décembre 2026
+
+Pages du lecteur PDF du rapport intégral 2026.
+
+- Les 36 valeurs corrigées le 17 décembre (Canada, Québec, Chine, France, Corée, Nouvelle-Zélande, Norvège, Suède) concordent avec les tableaux 1 à 3 (p. 12 à 25) et les notes pays vérifiées (Chine p. 144 : 98 jours, dont 83 après la naissance; Norvège p. 404 : option à 80 %, quotas de 19 semaines).
+- Allemagne, parental bien payé : 14 → 0. Tableau 3, p. 22 : 0; l’Elterngeld à 65 % est sous le seuil de 66 % (clé du tableau 1, p. 14).
+- Islande : maternité et paternité ramenées à 0 (tableaux 1 et 2, p. 13 et 16 : « see PL »; p. 15 : pas de congé de paternité en soi). Les 12 mois restent comptés une seule fois, au congé parental (tableau 3, p. 23).

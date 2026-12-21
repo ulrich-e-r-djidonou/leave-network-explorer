@@ -2668,7 +2668,7 @@
         "durationMonths": {
           "total": 36,
           "paid": 14,
-          "wellPaid": 14
+          "wellPaid": 0
         },
         "entitlementType": "individual",
         "motherQuotaMonths": 2,
@@ -3091,38 +3091,38 @@
       "federal": false,
       "subnationalVariations": [],
       "maternity": {
-        "exists": true,
+        "exists": false,
         "durationMonths": {
-          "total": 6,
-          "paid": 6,
-          "wellPaid": 6
+          "total": 0,
+          "paid": 0,
+          "wellPaid": 0
         },
-        "paymentRate": 80,
-        "paymentType": "earnings-related",
-        "ceiling": true,
+        "paymentRate": null,
+        "paymentType": null,
+        "ceiling": false,
         "obligatory": true,
         "transferable": true,
         "flexPartTime": true,
         "flexBlocks": true,
         "additionalForMultiple": true,
-        "fundingSource": "Maternity/Paternity Leave Fund, financed by insurance levy paid by employers",
-        "notes": "No separate maternity leave. Part of 12-month parental leave system (6 months per parent). Mother must take 2 weeks after birth. 6 weeks transferable to other parent."
+        "fundingSource": null,
+        "notes": "No separate maternity leave: the 12-month birth leave is counted under parental leave (Table 1: see PL). Mother must take 2 weeks after birth."
       },
       "paternity": {
-        "exists": true,
+        "exists": false,
         "durationMonths": {
-          "total": 6,
-          "paid": 6,
-          "wellPaid": 6
+          "total": 0,
+          "paid": 0,
+          "wellPaid": 0
         },
-        "paymentRate": 80,
-        "paymentType": "earnings-related",
-        "ceiling": true,
+        "paymentRate": null,
+        "paymentType": null,
+        "ceiling": false,
         "obligatory": false,
         "flexPartTime": true,
         "flexBlocks": true,
-        "fundingSource": "Maternity/Paternity Leave Fund, financed by insurance levy paid by employers",
-        "notes": "No separate paternity leave. Part of 12-month parental leave system (6 months per parent). 6 weeks transferable to other parent."
+        "fundingSource": null,
+        "notes": "No separate paternity leave: the father's 6 months are counted under parental leave (Table 2: see PL)."
       },
       "parental": {
         "exists": true,

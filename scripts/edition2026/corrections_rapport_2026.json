@@ -346,6 +346,119 @@
       "valeur": "National statutory total: 98 calendar days (15 prenatal + 83 postnatal), or about 3.26 total months. Table 2 reports only the postnatal portion: 2.8 months. Provincial supplements not included.",
       "justification": "Table 2 PDF p. 12 (postnatal); China note PDF p. 144–145: 98 days national total.",
       "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=144"
+    },
+    {
+      "entite": "DE",
+      "champ": "parental.durationMonths.wellPaid",
+      "valeur": 0,
+      "justification": "Table 3, PDF p. 22: Germany well-paid parental leave = 0 (Elterngeld 65%, below the 66% well-paid threshold defined in the table key, PDF p. 14).",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=22"
+    },
+    {
+      "entite": "IS",
+      "champ": "maternity.exists",
+      "valeur": false,
+      "justification": "Tables 1 and 2, PDF p. 13 and 16: Iceland = 'see PL'; PDF p. 15: 'there is, therefore, no Paternity leave per se'. The 12 months are counted once, under parental leave (Table 3, PDF p. 23).",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=13"
+    },
+    {
+      "entite": "IS",
+      "champ": "maternity.durationMonths",
+      "valeur": {
+        "total": 0,
+        "paid": 0,
+        "wellPaid": 0
+      },
+      "justification": "Tables 1 and 2, PDF p. 13 and 16: Iceland = 'see PL'; PDF p. 15: 'there is, therefore, no Paternity leave per se'. The 12 months are counted once, under parental leave (Table 3, PDF p. 23).",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=13"
+    },
+    {
+      "entite": "IS",
+      "champ": "maternity.paymentRate",
+      "valeur": null,
+      "justification": "Tables 1 and 2, PDF p. 13 and 16: Iceland = 'see PL'; PDF p. 15: 'there is, therefore, no Paternity leave per se'. The 12 months are counted once, under parental leave (Table 3, PDF p. 23).",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=13"
+    },
+    {
+      "entite": "IS",
+      "champ": "maternity.paymentType",
+      "valeur": null,
+      "justification": "Tables 1 and 2, PDF p. 13 and 16: Iceland = 'see PL'; PDF p. 15: 'there is, therefore, no Paternity leave per se'. The 12 months are counted once, under parental leave (Table 3, PDF p. 23).",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=13"
+    },
+    {
+      "entite": "IS",
+      "champ": "maternity.ceiling",
+      "valeur": false,
+      "justification": "Tables 1 and 2, PDF p. 13 and 16: Iceland = 'see PL'; PDF p. 15: 'there is, therefore, no Paternity leave per se'. The 12 months are counted once, under parental leave (Table 3, PDF p. 23).",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=13"
+    },
+    {
+      "entite": "IS",
+      "champ": "maternity.fundingSource",
+      "valeur": null,
+      "justification": "Tables 1 and 2, PDF p. 13 and 16: Iceland = 'see PL'; PDF p. 15: 'there is, therefore, no Paternity leave per se'. The 12 months are counted once, under parental leave (Table 3, PDF p. 23).",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=13"
+    },
+    {
+      "entite": "IS",
+      "champ": "maternity.notes",
+      "valeur": "No separate maternity leave: the 12-month birth leave is counted under parental leave (Table 1: see PL). Mother must take 2 weeks after birth.",
+      "justification": "Tables 1 and 2, PDF p. 13 and 16: Iceland = 'see PL'; PDF p. 15: 'there is, therefore, no Paternity leave per se'. The 12 months are counted once, under parental leave (Table 3, PDF p. 23).",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=13"
+    },
+    {
+      "entite": "IS",
+      "champ": "paternity.exists",
+      "valeur": false,
+      "justification": "Tables 1 and 2, PDF p. 13 and 16: Iceland = 'see PL'; PDF p. 15: 'there is, therefore, no Paternity leave per se'. The 12 months are counted once, under parental leave (Table 3, PDF p. 23).",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=16"
+    },
+    {
+      "entite": "IS",
+      "champ": "paternity.durationMonths",
+      "valeur": {
+        "total": 0,
+        "paid": 0,
+        "wellPaid": 0
+      },
+      "justification": "Tables 1 and 2, PDF p. 13 and 16: Iceland = 'see PL'; PDF p. 15: 'there is, therefore, no Paternity leave per se'. The 12 months are counted once, under parental leave (Table 3, PDF p. 23).",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=16"
+    },
+    {
+      "entite": "IS",
+      "champ": "paternity.paymentRate",
+      "valeur": null,
+      "justification": "Tables 1 and 2, PDF p. 13 and 16: Iceland = 'see PL'; PDF p. 15: 'there is, therefore, no Paternity leave per se'. The 12 months are counted once, under parental leave (Table 3, PDF p. 23).",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=16"
+    },
+    {
+      "entite": "IS",
+      "champ": "paternity.paymentType",
+      "valeur": null,
+      "justification": "Tables 1 and 2, PDF p. 13 and 16: Iceland = 'see PL'; PDF p. 15: 'there is, therefore, no Paternity leave per se'. The 12 months are counted once, under parental leave (Table 3, PDF p. 23).",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=16"
+    },
+    {
+      "entite": "IS",
+      "champ": "paternity.ceiling",
+      "valeur": false,
+      "justification": "Tables 1 and 2, PDF p. 13 and 16: Iceland = 'see PL'; PDF p. 15: 'there is, therefore, no Paternity leave per se'. The 12 months are counted once, under parental leave (Table 3, PDF p. 23).",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=16"
+    },
+    {
+      "entite": "IS",
+      "champ": "paternity.fundingSource",
+      "valeur": null,
+      "justification": "Tables 1 and 2, PDF p. 13 and 16: Iceland = 'see PL'; PDF p. 15: 'there is, therefore, no Paternity leave per se'. The 12 months are counted once, under parental leave (Table 3, PDF p. 23).",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=16"
+    },
+    {
+      "entite": "IS",
+      "champ": "paternity.notes",
+      "valeur": "No separate paternity leave: the father's 6 months are counted under parental leave (Table 2: see PL).",
+      "justification": "Tables 1 and 2, PDF p. 13 and 16: Iceland = 'see PL'; PDF p. 15: 'there is, therefore, no Paternity leave per se'. The 12 months are counted once, under parental leave (Table 3, PDF p. 23).",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=16"
     }
   ]
 }
