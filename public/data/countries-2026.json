@@ -204,7 +204,7 @@
         "exists": true,
         "durationMonths": {
           "total": 24,
-          "paid": 5.58,
+          "paid": 5.6,
           "wellPaid": 0
         },
         "entitlementType": "individual",
@@ -310,8 +310,8 @@
         "exists": true,
         "durationMonths": {
           "total": 24,
-          "paid": 12,
-          "wellPaid": 12
+          "paid": 14.2,
+          "wellPaid": 14.2
         },
         "entitlementType": "family",
         "motherQuotaMonths": 2,
@@ -825,8 +825,8 @@
       "parental": {
         "exists": true,
         "durationMonths": {
-          "total": 12,
-          "paid": 12,
+          "total": 24,
+          "paid": 24,
           "wellPaid": 0
         },
         "entitlementType": "family",
@@ -839,7 +839,11 @@
         "ceiling": true,
         "flexPartTime": true,
         "flexBlocks": false,
-        "fundingSource": "National Social Security Institute"
+        "fundingSource": "National Social Security Institute",
+        "reducedByMaternity": [
+          "total",
+          "paid"
+        ]
       },
       "childcareLeave": {
         "exists": true,
@@ -1868,7 +1872,7 @@
         "durationMonths": {
           "total": 8,
           "paid": 8,
-          "wellPaid": 6
+          "wellPaid": 8
         },
         "entitlementType": "individual",
         "motherQuotaMonths": 2,
@@ -1982,7 +1986,7 @@
       "parental": {
         "exists": true,
         "durationMonths": {
-          "total": 4.2,
+          "total": 8.4,
           "paid": 1.9,
           "wellPaid": 1.9
         },
@@ -2100,7 +2104,7 @@
         "durationMonths": {
           "total": 36,
           "paid": 36,
-          "wellPaid": 0
+          "wellPaid": 6.5
         },
         "entitlementType": "family",
         "motherQuotaMonths": null,
@@ -2169,7 +2173,7 @@
         "durationMonths": {
           "total": 3.3,
           "paid": 3.3,
-          "wellPaid": 0
+          "wellPaid": 3.3
         },
         "paymentRate": null,
         "paymentType": "earnings-related",
@@ -2186,7 +2190,7 @@
         "durationMonths": {
           "total": 0.47,
           "paid": 0.47,
-          "wellPaid": 0
+          "wellPaid": 0.47
         },
         "paymentRate": null,
         "paymentType": "earnings-related",
@@ -2201,7 +2205,7 @@
         "durationMonths": {
           "total": 6.5,
           "paid": 6.5,
-          "wellPaid": 0
+          "wellPaid": 6.5
         },
         "entitlementType": "individual",
         "motherQuotaMonths": 2.1,
@@ -2213,7 +2217,8 @@
         "ceiling": true,
         "flexPartTime": true,
         "flexBlocks": true,
-        "fundingSource": "State from general taxation"
+        "fundingSource": "State from general taxation",
+        "notes": "6.5 months per couple, all well-paid (Table 3, with a ceiling on payments). Well-paid leave lasts until the child is 11.1 months (Table 4)."
       },
       "childcareLeave": {
         "exists": false,
@@ -2576,7 +2581,11 @@
           "exists": true,
           "details_en": "First child: 6 paid months per parent, up to 12 per couple (Table 4 unit). Different rules apply for subsequent children.",
           "details_fr": "Premier enfant : 6 mois payés par parent, 12 par couple (unité du tableau 4). À partir du deuxième enfant, les durées dépendent du partage et de la situation familiale."
-        }
+        },
+        "reducedByMaternity": [
+          "total",
+          "paid"
+        ]
       },
       "childcareLeave": {
         "exists": false,
@@ -2666,9 +2675,9 @@
       "parental": {
         "exists": true,
         "durationMonths": {
-          "total": 36,
+          "total": 72,
           "paid": 14,
-          "wellPaid": 14
+          "wellPaid": 0
         },
         "entitlementType": "individual",
         "motherQuotaMonths": 2,
@@ -2681,7 +2690,11 @@
         "flexPartTime": true,
         "flexBlocks": true,
         "fundingSource": "Federal government through general taxation",
-        "notes": "Basiselterngeld: 65% of net earnings, min EUR 300, max EUR 1,800/month for 12+2 partner months. ElterngeldPlus: up to 24+4 months at half rate for part-time workers. Income limit of EUR 175,000 from April 2025."
+        "notes": "Basiselterngeld: 65% of net earnings, min EUR 300, max EUR 1,800/month for 12+2 partner months. ElterngeldPlus: up to 24+4 months at half rate for part-time workers. Income limit of EUR 175,000 from April 2025.",
+        "reducedByMaternity": [
+          "total",
+          "paid"
+        ]
       },
       "childcareLeave": {
         "exists": true,
@@ -2829,8 +2842,8 @@
       "parental": {
         "exists": true,
         "durationMonths": {
-          "total": 4,
-          "paid": 2,
+          "total": 8,
+          "paid": 4,
           "wellPaid": 0
         },
         "entitlementType": "individual",
@@ -3033,7 +3046,12 @@
         "flexPartTime": true,
         "flexBlocks": false,
         "fundingSource": "GYED: NHIF. GYES: Treasury from general taxation.",
-        "notes": "GYED (insured): 70% of earnings until child's 2nd birthday, max HUF 407,120/month. GYES (universal): flat-rate HUF 28,500/month until child's 3rd birthday. 44 days additional paid leave at 10% for employed parents with child under 3."
+        "notes": "GYED (insured): 70% of earnings until child's 2nd birthday, max HUF 407,120/month. GYES (universal): flat-rate HUF 28,500/month until child's 3rd birthday. 44 days additional paid leave at 10% for employed parents with child under 3.",
+        "reducedByMaternity": [
+          "total",
+          "paid",
+          "wellPaid"
+        ]
       },
       "childcareLeave": {
         "exists": true,
@@ -3091,38 +3109,38 @@
       "federal": false,
       "subnationalVariations": [],
       "maternity": {
-        "exists": true,
+        "exists": false,
         "durationMonths": {
-          "total": 6,
-          "paid": 6,
-          "wellPaid": 6
+          "total": 0,
+          "paid": 0,
+          "wellPaid": 0
         },
-        "paymentRate": 80,
-        "paymentType": "earnings-related",
-        "ceiling": true,
+        "paymentRate": null,
+        "paymentType": null,
+        "ceiling": false,
         "obligatory": true,
         "transferable": true,
         "flexPartTime": true,
         "flexBlocks": true,
         "additionalForMultiple": true,
-        "fundingSource": "Maternity/Paternity Leave Fund, financed by insurance levy paid by employers",
-        "notes": "No separate maternity leave. Part of 12-month parental leave system (6 months per parent). Mother must take 2 weeks after birth. 6 weeks transferable to other parent."
+        "fundingSource": null,
+        "notes": "No separate maternity leave: the 12-month birth leave is counted under parental leave (Table 1: see PL). Mother must take 2 weeks after birth."
       },
       "paternity": {
-        "exists": true,
+        "exists": false,
         "durationMonths": {
-          "total": 6,
-          "paid": 6,
-          "wellPaid": 6
+          "total": 0,
+          "paid": 0,
+          "wellPaid": 0
         },
-        "paymentRate": 80,
-        "paymentType": "earnings-related",
-        "ceiling": true,
+        "paymentRate": null,
+        "paymentType": null,
+        "ceiling": false,
         "obligatory": false,
         "flexPartTime": true,
         "flexBlocks": true,
-        "fundingSource": "Maternity/Paternity Leave Fund, financed by insurance levy paid by employers",
-        "notes": "No separate paternity leave. Part of 12-month parental leave system (6 months per parent). 6 weeks transferable to other parent."
+        "fundingSource": null,
+        "notes": "No separate paternity leave: the father's 6 months are counted under parental leave (Table 2: see PL)."
       },
       "parental": {
         "exists": true,
@@ -3231,8 +3249,8 @@
       "parental": {
         "exists": true,
         "durationMonths": {
-          "total": 8.14,
-          "paid": 2.09,
+          "total": 16,
+          "paid": 4.2,
           "wellPaid": 0
         },
         "entitlementType": "individual",
@@ -3435,7 +3453,7 @@
         "durationMonths": {
           "total": 10,
           "paid": 9,
-          "wellPaid": 1.4
+          "wellPaid": 2
         },
         "entitlementType": "individual",
         "motherQuotaMonths": 3,
@@ -3553,7 +3571,7 @@
         "durationMonths": {
           "total": 12,
           "paid": 12,
-          "wellPaid": 6
+          "wellPaid": 12
         },
         "entitlementType": "individual",
         "motherQuotaMonths": 12,
@@ -3566,7 +3584,11 @@
         "flexPartTime": false,
         "flexBlocks": true,
         "fundingSource": "Employment insurance system",
-        "notes": "Each parent: until child is 12 months (14 months if both parents take leave). 67% for first 180 days, then 50%. Can extend to 24 months if childcare unavailable. Postnatal Leave Support Benefit adds 13% for qualifying parents."
+        "notes": "Each parent: until child is 12 months (14 months if both parents take leave). 67% for first 180 days, then 50%. Can extend to 24 months if childcare unavailable. Postnatal Leave Support Benefit adds 13% for qualifying parents.",
+        "reducedByMaternity": [
+          "total",
+          "paid"
+        ]
       },
       "childcareLeave": {
         "exists": false,
@@ -3894,8 +3916,8 @@
       "parental": {
         "exists": true,
         "durationMonths": {
-          "total": 18,
-          "paid": 17,
+          "total": 36,
+          "paid": 13,
           "wellPaid": 0
         },
         "entitlementType": "mixed",
@@ -4103,9 +4125,9 @@
       "parental": {
         "exists": true,
         "durationMonths": {
-          "total": 6,
-          "paid": 6,
-          "wellPaid": 6
+          "total": 12,
+          "paid": 12,
+          "wellPaid": 12
         },
         "entitlementType": "individual",
         "motherQuotaMonths": 6,
@@ -4203,7 +4225,7 @@
         "exists": true,
         "durationMonths": {
           "total": 12,
-          "paid": 2,
+          "paid": 4,
           "wellPaid": 0
         },
         "entitlementType": "family",
@@ -4595,9 +4617,9 @@
       "parental": {
         "exists": true,
         "durationMonths": {
-          "total": 6,
-          "paid": 2.09,
-          "wellPaid": 2.09
+          "total": 12.1,
+          "paid": 4.2,
+          "wellPaid": 4.2
         },
         "entitlementType": "individual",
         "motherQuotaMonths": 6,
@@ -4982,9 +5004,9 @@
       "parental": {
         "exists": true,
         "durationMonths": {
-          "total": 6,
-          "paid": 6,
-          "wellPaid": 0
+          "total": 12,
+          "paid": 12,
+          "wellPaid": 5
         },
         "entitlementType": "individual",
         "motherQuotaMonths": 3,
@@ -5495,7 +5517,11 @@
         "ceiling": false,
         "flexPartTime": true,
         "flexBlocks": true,
-        "fundingSource": "General taxation. Flat-rate parental allowance of EUR482/month (EUR352 for those without prior maternity benefit)."
+        "fundingSource": "General taxation. Flat-rate parental allowance of EUR482/month (EUR352 for those without prior maternity benefit).",
+        "reducedByMaternity": [
+          "total",
+          "paid"
+        ]
       },
       "childcareLeave": {
         "exists": false,
@@ -5597,9 +5623,9 @@
       "parental": {
         "exists": true,
         "durationMonths": {
-          "total": 10.5,
-          "paid": 10.5,
-          "wellPaid": 10.5
+          "total": 10.7,
+          "paid": 10.7,
+          "wellPaid": 10.7
         },
         "entitlementType": "individual",
         "motherQuotaMonths": 1.4,
@@ -5698,9 +5724,9 @@
       "parental": {
         "exists": true,
         "durationMonths": {
-          "total": 0.33,
-          "paid": 0.33,
-          "wellPaid": 0
+          "total": 0.3,
+          "paid": 0.3,
+          "wellPaid": 0.3
         },
         "entitlementType": "individual",
         "motherQuotaMonths": null,
@@ -5796,7 +5822,7 @@
       "parental": {
         "exists": true,
         "durationMonths": {
-          "total": 37.9,
+          "total": 39.7,
           "paid": 0,
           "wellPaid": 0
         },
@@ -6422,7 +6448,7 @@
       "parental": {
         "exists": true,
         "durationMonths": {
-          "total": 4.2,
+          "total": 8.4,
           "paid": 0,
           "wellPaid": 0
         },
@@ -7145,9 +7171,9 @@
       "parental": {
         "exists": true,
         "durationMonths": {
-          "total": 3,
+          "total": 6,
           "paid": 3,
-          "wellPaid": 3
+          "wellPaid": 2.7
         },
         "entitlementType": "family",
         "motherQuotaMonths": null,

@@ -31,6 +31,8 @@ export interface ParentalLeave extends LeavePolicy {
   motherQuotaMonths: number | null;
   fatherQuotaMonths: number | null;
   sharedPortionMonths: number | null;
+  /** Fields marked with an arrow in Table 3 of the report: parental leave is reduced by paid maternity leave. */
+  reducedByMaternity?: ("total" | "paid" | "wellPaid")[];
 }
 
 export interface ChildcareLeave {

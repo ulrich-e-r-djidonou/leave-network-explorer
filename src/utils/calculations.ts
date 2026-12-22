@@ -47,6 +47,19 @@ export function getIndicatorValue(
   }
 }
 
+/**
+ * Parental months to add to maternity and paternity in a total. Where Table 3 of the
+ * report marks the value with an arrow, the parental duration already contains paid
+ * maternity leave, so the maternity months are taken off to avoid counting them twice.
+ * The parental value itself is shown as printed in the report.
+ */
+export function getParentalAddedMonths(country: Country, field: "total" | "paid" | "wellPaid"): number {
+  const value = country.parental?.durationMonths?.[field] ?? 0;
+  if (!country.parental?.reducedByMaternity?.includes(field)) return value;
+  const maternity = country.maternity?.exists ? country.maternity.durationMonths?.[field] ?? 0 : 0;
+  return Math.max(0, value - maternity);
+}
+
 /** Total paid leave across all types */
 export function getTotalLeaveMonths(country: Country): number {
   let total = 0;
@@ -54,8 +67,7 @@ export function getTotalLeaveMonths(country: Country): number {
     total += country.maternity.durationMonths.paid;
   if (country.paternity?.exists && country.paternity?.durationMonths?.paid)
     total += country.paternity.durationMonths.paid;
-  if (country.parental?.exists && country.parental?.durationMonths?.paid)
-    total += country.parental.durationMonths.paid;
+  if (country.parental?.exists) total += getParentalAddedMonths(country, "paid");
   return total;
 }
 
@@ -81,7 +93,7 @@ export function getGenerosityScore(country: Country): number | null {
   let total = 0;
   for (const policy of [country.maternity, country.paternity, country.parental]) {
     if (!policy?.exists) continue;
-    const months = policy.durationMonths?.paid;
+    const months = policy === country.parental ? getParentalAddedMonths(country, "paid") : policy.durationMonths?.paid;
     if (months == null) return null;
     if (months === 0) continue;
     const rate = policy.paymentRate;
@@ -98,8 +110,7 @@ export function getTotalWellPaidMonths(country: Country): number {
     total += country.maternity.durationMonths.wellPaid;
   if (country.paternity?.exists && country.paternity?.durationMonths?.wellPaid)
     total += country.paternity.durationMonths.wellPaid;
-  if (country.parental?.exists && country.parental?.durationMonths?.wellPaid)
-    total += country.parental.durationMonths.wellPaid;
+  if (country.parental?.exists) total += getParentalAddedMonths(country, "wellPaid");
   return total;
 }
 

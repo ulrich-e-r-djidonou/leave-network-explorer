@@ -46,8 +46,8 @@ export function MethodologyPage() {
         <SectionTitle>{isFr ? "Lire les chiffres de 2026" : "Reading the 2026 figures"}</SectionTitle>
         <p className="text-sm text-slate-700 dark:text-slate-300">
           {isFr
-            ? "L’édition 2026 reste provisoire. Les durées peuvent inclure la période prénatale ou ne couvrir que la période postnatale, et être exprimées par parent ou par couple. Ne pas interpréter les classements comme des comparaisons entièrement harmonisées."
-            : "The 2026 edition remains provisional. Durations may include prenatal leave or cover only postnatal leave, and may be measured per parent or per couple. Rankings are not fully harmonised comparisons."}
+            ? "L’édition 2026 reste provisoire. Les durées de maternité peuvent inclure la période prénatale. Le congé parental est compté par couple, comme au tableau 3 du rapport; quand le rapport le marque d’une flèche, il comprend déjà la maternité payée, qui n’est alors pas comptée deux fois dans les totaux. Ne pas interpréter les classements comme des comparaisons entièrement harmonisées."
+            : "The 2026 edition remains provisional. Maternity durations may include prenatal leave. Parental leave is counted per couple, as in Table 3 of the report; where the report marks it with an arrow, it already includes paid maternity leave, which is then not counted twice in totals. Rankings are not fully harmonised comparisons."}
         </p>
         <a className="underline text-teal-700 dark:text-teal-300" href="https://leavenetwork.org/annual-review-reports/annual-review-2026" target="_blank" rel="noreferrer">
           {isFr ? "Rapport officiel 2026 et tableaux sources" : "Official 2026 report and source tables"}

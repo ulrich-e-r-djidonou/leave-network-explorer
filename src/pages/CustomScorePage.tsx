@@ -3,7 +3,7 @@ import { useState, useMemo } from 'react';
 import { RotateCcw, Search, X } from 'lucide-react';
 import type { Country } from '../types';
 import { useTranslation } from '../hooks/useTranslation';
-import { getTotalLeaveMonths } from '../utils/calculations';
+import { getTotalLeaveMonths, getParentalAddedMonths } from '../utils/calculations';
 import { getCountryName } from '../utils/countryNames';
 
 interface Weights {
@@ -30,8 +30,7 @@ function computeSubScores(country: Country) {
     wellPaid += country.maternity.durationMonths.wellPaid;
   if (country.paternity?.durationMonths?.wellPaid)
     wellPaid += country.paternity.durationMonths.wellPaid;
-  if (country.parental?.durationMonths?.wellPaid)
-    wellPaid += country.parental.durationMonths.wellPaid;
+  if (country.parental?.exists) wellPaid += getParentalAddedMonths(country, "wellPaid");
   const wellpaidRaw = Math.min(30, wellPaid * 2) / 30;
 
   const types = [country.maternity, country.paternity, country.parental].filter(Boolean);
