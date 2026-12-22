@@ -489,26 +489,455 @@
       "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=22"
     },
     {
+      "entite": "AU",
+      "champ": "parental.durationMonths",
+      "valeur": {
+        "total": 24,
+        "paid": 5.6,
+        "wellPaid": 0
+      },
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 21: 24 / 5.6 / 0.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=21"
+    },
+    {
+      "entite": "AU",
+      "champ": "parental.reducedByMaternity",
+      "valeur": null,
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 21: 24 / 5.6 / 0.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=21"
+    },
+    {
+      "entite": "AT",
+      "champ": "parental.durationMonths",
+      "valeur": {
+        "total": 24,
+        "paid": 14.2,
+        "wellPaid": 14.2
+      },
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 21: 24 / 14.2 / 14.2. Paid: range 14.2-35.4 in Table 3; lower bound shown.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=21"
+    },
+    {
+      "entite": "AT",
+      "champ": "parental.reducedByMaternity",
+      "valeur": null,
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 21: 24 / 14.2 / 14.2. Paid: range 14.2-35.4 in Table 3; lower bound shown.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=21"
+    },
+    {
+      "entite": "BG",
+      "champ": "parental.durationMonths",
+      "valeur": {
+        "total": 24,
+        "paid": 24,
+        "wellPaid": 0
+      },
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 21: 24 / 24 / 0. Arrow on total, paid: duration reduced by paid maternity leave (key, PDF p. 25).",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=21"
+    },
+    {
+      "entite": "BG",
+      "champ": "parental.reducedByMaternity",
+      "valeur": [
+        "total",
+        "paid"
+      ],
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 21: 24 / 24 / 0. Arrow on total, paid: duration reduced by paid maternity leave (key, PDF p. 25).",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=21"
+    },
+    {
+      "entite": "HR",
+      "champ": "parental.durationMonths",
+      "valeur": {
+        "total": 8,
+        "paid": 8,
+        "wellPaid": 8
+      },
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 22: 8 / 8 / 8.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=22"
+    },
+    {
+      "entite": "HR",
+      "champ": "parental.reducedByMaternity",
+      "valeur": null,
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 22: 8 / 8 / 8.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=22"
+    },
+    {
+      "entite": "CY",
+      "champ": "parental.durationMonths",
+      "valeur": {
+        "total": 8.4,
+        "paid": 1.9,
+        "wellPaid": 1.9
+      },
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 22: 8.4 / 1.9 / 1.9.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=22"
+    },
+    {
+      "entite": "CY",
+      "champ": "parental.reducedByMaternity",
+      "valeur": null,
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 22: 8.4 / 1.9 / 1.9.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=22"
+    },
+    {
+      "entite": "CZ",
+      "champ": "parental.durationMonths",
+      "valeur": {
+        "total": 36,
+        "paid": 36,
+        "wellPaid": 6.5
+      },
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 22: 36 / 36 / 6.5. Paid: range 6.5-36 in Table 3; upper bound shown.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=22"
+    },
+    {
+      "entite": "CZ",
+      "champ": "parental.reducedByMaternity",
+      "valeur": null,
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 22: 36 / 36 / 6.5. Paid: range 6.5-36 in Table 3; upper bound shown.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=22"
+    },
+    {
+      "entite": "FR",
+      "champ": "parental.durationMonths",
+      "valeur": {
+        "total": 36,
+        "paid": 12,
+        "wellPaid": 0
+      },
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 22: 36 / 12 / 0. Arrow on total, paid: duration reduced by paid maternity leave (key, PDF p. 25).",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=22"
+    },
+    {
+      "entite": "FR",
+      "champ": "parental.reducedByMaternity",
+      "valeur": [
+        "total",
+        "paid"
+      ],
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 22: 36 / 12 / 0. Arrow on total, paid: duration reduced by paid maternity leave (key, PDF p. 25).",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=22"
+    },
+    {
+      "entite": "DE",
+      "champ": "parental.durationMonths",
+      "valeur": {
+        "total": 72,
+        "paid": 14,
+        "wellPaid": 0
+      },
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 22: 72 / 14 / 0. Arrow on total, paid: duration reduced by paid maternity leave (key, PDF p. 25). Paid: range 14-28 in Table 3; lower bound shown.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=22"
+    },
+    {
+      "entite": "DE",
+      "champ": "parental.reducedByMaternity",
+      "valeur": [
+        "total",
+        "paid"
+      ],
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 22: 72 / 14 / 0. Arrow on total, paid: duration reduced by paid maternity leave (key, PDF p. 25). Paid: range 14-28 in Table 3; lower bound shown.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=22"
+    },
+    {
+      "entite": "GR",
+      "champ": "parental.durationMonths",
+      "valeur": {
+        "total": 8,
+        "paid": 4,
+        "wellPaid": 0
+      },
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 22: 8 / 4 / 0. Private sector row of Table 3.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=22"
+    },
+    {
+      "entite": "GR",
+      "champ": "parental.reducedByMaternity",
+      "valeur": null,
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 22: 8 / 4 / 0. Private sector row of Table 3.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=22"
+    },
+    {
       "entite": "HU",
       "champ": "parental.durationMonths",
       "valeur": {
-        "total": 30.4,
-        "paid": 30.4,
-        "wellPaid": 18.4
+        "total": 36,
+        "paid": 36,
+        "wellPaid": 24
       },
-      "justification": "Table 3, PDF p. 23: Hungary parental leave marked with an arrow: reduced by the duration of paid maternity leave (5.6 months, Table 1, PDF p. 12); key, PDF p. 25. Table 4, PDF p. 27: leave ends at 36 months, well-paid leave at 24 months.",
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 23: 36 / 36 / 24. Arrow on total, paid, wellPaid: duration reduced by paid maternity leave (key, PDF p. 25).",
       "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=23"
+    },
+    {
+      "entite": "HU",
+      "champ": "parental.reducedByMaternity",
+      "valeur": [
+        "total",
+        "paid",
+        "wellPaid"
+      ],
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 23: 36 / 36 / 24. Arrow on total, paid, wellPaid: duration reduced by paid maternity leave (key, PDF p. 25).",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=23"
+    },
+    {
+      "entite": "IE",
+      "champ": "parental.durationMonths",
+      "valeur": {
+        "total": 16,
+        "paid": 4.2,
+        "wellPaid": 0
+      },
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 23: 16 / 4.2 / 0.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=23"
+    },
+    {
+      "entite": "IE",
+      "champ": "parental.reducedByMaternity",
+      "valeur": null,
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 23: 16 / 4.2 / 0.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=23"
+    },
+    {
+      "entite": "IT",
+      "champ": "parental.durationMonths",
+      "valeur": {
+        "total": 10,
+        "paid": 9,
+        "wellPaid": 2
+      },
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 23: 10 / 9 / 2.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=23"
+    },
+    {
+      "entite": "IT",
+      "champ": "parental.reducedByMaternity",
+      "valeur": null,
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 23: 10 / 9 / 2.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=23"
+    },
+    {
+      "entite": "JP",
+      "champ": "parental.durationMonths",
+      "valeur": {
+        "total": 12,
+        "paid": 12,
+        "wellPaid": 12
+      },
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 23: 12 / 12 / 12. Arrow on total, paid: duration reduced by paid maternity leave (key, PDF p. 25).",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=23"
+    },
+    {
+      "entite": "JP",
+      "champ": "parental.reducedByMaternity",
+      "valeur": [
+        "total",
+        "paid"
+      ],
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 23: 12 / 12 / 12. Arrow on total, paid: duration reduced by paid maternity leave (key, PDF p. 25).",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=23"
+    },
+    {
+      "entite": "LV",
+      "champ": "parental.durationMonths",
+      "valeur": {
+        "total": 36,
+        "paid": 13,
+        "wellPaid": 0
+      },
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 23: 36 / 13 / 0. Paid: range 13-19 in Table 3; lower bound shown.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=23"
+    },
+    {
+      "entite": "LV",
+      "champ": "parental.reducedByMaternity",
+      "valeur": null,
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 23: 36 / 13 / 0. Paid: range 13-19 in Table 3; lower bound shown.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=23"
+    },
+    {
+      "entite": "LU",
+      "champ": "parental.durationMonths",
+      "valeur": {
+        "total": 12,
+        "paid": 12,
+        "wellPaid": 12
+      },
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 23: 12 / 12 / 12.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=23"
+    },
+    {
+      "entite": "LU",
+      "champ": "parental.reducedByMaternity",
+      "valeur": null,
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 23: 12 / 12 / 12.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=23"
+    },
+    {
+      "entite": "MT",
+      "champ": "parental.durationMonths",
+      "valeur": {
+        "total": 12,
+        "paid": 4,
+        "wellPaid": 0
+      },
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 23: 12 / 4 / 0. Public sector row of Table 3.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=23"
+    },
+    {
+      "entite": "MT",
+      "champ": "parental.reducedByMaternity",
+      "valeur": null,
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 23: 12 / 4 / 0. Public sector row of Table 3.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=23"
+    },
+    {
+      "entite": "NL",
+      "champ": "parental.durationMonths",
+      "valeur": {
+        "total": 12.1,
+        "paid": 4.2,
+        "wellPaid": 4.2
+      },
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 24: 12.1 / 4.2 / 4.2.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=24"
+    },
+    {
+      "entite": "NL",
+      "champ": "parental.reducedByMaternity",
+      "valeur": null,
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 24: 12.1 / 4.2 / 4.2.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=24"
+    },
+    {
+      "entite": "PT",
+      "champ": "parental.durationMonths",
+      "valeur": {
+        "total": 12,
+        "paid": 12,
+        "wellPaid": 5
+      },
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 24: 12 / 12 / 5.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=24"
+    },
+    {
+      "entite": "PT",
+      "champ": "parental.reducedByMaternity",
+      "valeur": null,
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 24: 12 / 12 / 5.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=24"
     },
     {
       "entite": "SK",
       "champ": "parental.durationMonths",
       "valeur": {
-        "total": 29.5,
-        "paid": 29.5,
+        "total": 36,
+        "paid": 36,
         "wellPaid": 6.5
       },
-      "justification": "Table 3, PDF p. 24: Slovakia parental leave marked with an arrow: reduced by the duration of paid maternity leave (6.5 months, Table 1, PDF p. 13); key, PDF p. 25. Table 4, PDF p. 28: leave ends at 36 months, well-paid leave at 13 months.",
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 24: 36 / 36 / 6.5. Arrow on total, paid: duration reduced by paid maternity leave (key, PDF p. 25).",
       "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=24"
+    },
+    {
+      "entite": "SK",
+      "champ": "parental.reducedByMaternity",
+      "valeur": [
+        "total",
+        "paid"
+      ],
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 24: 36 / 36 / 6.5. Arrow on total, paid: duration reduced by paid maternity leave (key, PDF p. 25).",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=24"
+    },
+    {
+      "entite": "SI",
+      "champ": "parental.durationMonths",
+      "valeur": {
+        "total": 10.7,
+        "paid": 10.7,
+        "wellPaid": 10.7
+      },
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 24: 10.7 / 10.7 / 10.7.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=24"
+    },
+    {
+      "entite": "SI",
+      "champ": "parental.reducedByMaternity",
+      "valeur": null,
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 24: 10.7 / 10.7 / 10.7.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=24"
+    },
+    {
+      "entite": "ZA",
+      "champ": "parental.durationMonths",
+      "valeur": {
+        "total": 0.3,
+        "paid": 0.3,
+        "wellPaid": 0.3
+      },
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 24: 0.3 / 0.3 / 0.3.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=24"
+    },
+    {
+      "entite": "ZA",
+      "champ": "parental.reducedByMaternity",
+      "valeur": null,
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 24: 0.3 / 0.3 / 0.3.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=24"
+    },
+    {
+      "entite": "ES",
+      "champ": "parental.durationMonths",
+      "valeur": {
+        "total": 39.7,
+        "paid": 0,
+        "wellPaid": 0
+      },
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 24: 39.7 / 0 / 0. Table 3 shows no payment (..).",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=24"
+    },
+    {
+      "entite": "ES",
+      "champ": "parental.reducedByMaternity",
+      "valeur": null,
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 24: 39.7 / 0 / 0. Table 3 shows no payment (..).",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=24"
+    },
+    {
+      "entite": "GB",
+      "champ": "parental.durationMonths",
+      "valeur": {
+        "total": 8.4,
+        "paid": 0,
+        "wellPaid": 0
+      },
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 25: 8.4 / 0 / 0. Table 3 shows no payment (..).",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=25"
+    },
+    {
+      "entite": "GB",
+      "champ": "parental.reducedByMaternity",
+      "valeur": null,
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 25: 8.4 / 0 / 0. Table 3 shows no payment (..).",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=25"
+    },
+    {
+      "entite": "UY",
+      "champ": "parental.durationMonths",
+      "valeur": {
+        "total": 6,
+        "paid": 3,
+        "wellPaid": 2.7
+      },
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 25: 6 / 3 / 2.7.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=25"
+    },
+    {
+      "entite": "UY",
+      "champ": "parental.reducedByMaternity",
+      "valeur": null,
+      "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 25: 6 / 3 / 2.7.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=25"
     }
   ]
 }
