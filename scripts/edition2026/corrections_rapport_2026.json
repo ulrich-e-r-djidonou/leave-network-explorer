@@ -459,6 +459,56 @@
       "valeur": "No separate paternity leave: the father's 6 months are counted under parental leave (Table 2: see PL).",
       "justification": "Tables 1 and 2, PDF p. 13 and 16: Iceland = 'see PL'; PDF p. 15: 'there is, therefore, no Paternity leave per se'. The 12 months are counted once, under parental leave (Table 3, PDF p. 23).",
       "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=16"
+    },
+    {
+      "entite": "DK",
+      "champ": "maternity.durationMonths.wellPaid",
+      "valeur": 3.3,
+      "justification": "Tables 1-3, PDF p. 12, 16 and 22: Denmark well-paid = paid (2.3*, 2 weeks*, 6.5*); * = ceiling on payments, which does not remove well-paid status (key, PDF p. 14 and 25). Table 4, PDF p. 27: well-paid leave lasts until 11.1 months, the end of leave. Replaces the 2025 choice of 0.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=12"
+    },
+    {
+      "entite": "DK",
+      "champ": "paternity.durationMonths.wellPaid",
+      "valeur": 0.47,
+      "justification": "Tables 1-3, PDF p. 12, 16 and 22: Denmark well-paid = paid (2.3*, 2 weeks*, 6.5*); * = ceiling on payments, which does not remove well-paid status (key, PDF p. 14 and 25). Table 4, PDF p. 27: well-paid leave lasts until 11.1 months, the end of leave. Replaces the 2025 choice of 0.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=16"
+    },
+    {
+      "entite": "DK",
+      "champ": "parental.durationMonths.wellPaid",
+      "valeur": 6.5,
+      "justification": "Tables 1-3, PDF p. 12, 16 and 22: Denmark well-paid = paid (2.3*, 2 weeks*, 6.5*); * = ceiling on payments, which does not remove well-paid status (key, PDF p. 14 and 25). Table 4, PDF p. 27: well-paid leave lasts until 11.1 months, the end of leave. Replaces the 2025 choice of 0.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=22"
+    },
+    {
+      "entite": "DK",
+      "champ": "parental.notes",
+      "valeur": "6.5 months per couple, all well-paid (Table 3, with a ceiling on payments). Well-paid leave lasts until the child is 11.1 months (Table 4).",
+      "justification": "Tables 1-3, PDF p. 12, 16 and 22: Denmark well-paid = paid (2.3*, 2 weeks*, 6.5*); * = ceiling on payments, which does not remove well-paid status (key, PDF p. 14 and 25). Table 4, PDF p. 27: well-paid leave lasts until 11.1 months, the end of leave. Replaces the 2025 choice of 0.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=22"
+    },
+    {
+      "entite": "HU",
+      "champ": "parental.durationMonths",
+      "valeur": {
+        "total": 30.4,
+        "paid": 30.4,
+        "wellPaid": 18.4
+      },
+      "justification": "Table 3, PDF p. 23: Hungary parental leave marked with an arrow: reduced by the duration of paid maternity leave (5.6 months, Table 1, PDF p. 12); key, PDF p. 25. Table 4, PDF p. 27: leave ends at 36 months, well-paid leave at 24 months.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=23"
+    },
+    {
+      "entite": "SK",
+      "champ": "parental.durationMonths",
+      "valeur": {
+        "total": 29.5,
+        "paid": 29.5,
+        "wellPaid": 6.5
+      },
+      "justification": "Table 3, PDF p. 24: Slovakia parental leave marked with an arrow: reduced by the duration of paid maternity leave (6.5 months, Table 1, PDF p. 13); key, PDF p. 25. Table 4, PDF p. 28: leave ends at 36 months, well-paid leave at 13 months.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=24"
     }
   ]
 }

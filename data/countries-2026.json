@@ -2169,7 +2169,7 @@
         "durationMonths": {
           "total": 3.3,
           "paid": 3.3,
-          "wellPaid": 0
+          "wellPaid": 3.3
         },
         "paymentRate": null,
         "paymentType": "earnings-related",
@@ -2186,7 +2186,7 @@
         "durationMonths": {
           "total": 0.47,
           "paid": 0.47,
-          "wellPaid": 0
+          "wellPaid": 0.47
         },
         "paymentRate": null,
         "paymentType": "earnings-related",
@@ -2201,7 +2201,7 @@
         "durationMonths": {
           "total": 6.5,
           "paid": 6.5,
-          "wellPaid": 0
+          "wellPaid": 6.5
         },
         "entitlementType": "individual",
         "motherQuotaMonths": 2.1,
@@ -2213,7 +2213,8 @@
         "ceiling": true,
         "flexPartTime": true,
         "flexBlocks": true,
-        "fundingSource": "State from general taxation"
+        "fundingSource": "State from general taxation",
+        "notes": "6.5 months per couple, all well-paid (Table 3, with a ceiling on payments). Well-paid leave lasts until the child is 11.1 months (Table 4)."
       },
       "childcareLeave": {
         "exists": false,
@@ -3018,9 +3019,9 @@
       "parental": {
         "exists": true,
         "durationMonths": {
-          "total": 36,
-          "paid": 36,
-          "wellPaid": 24
+          "total": 30.4,
+          "paid": 30.4,
+          "wellPaid": 18.4
         },
         "entitlementType": "family",
         "motherQuotaMonths": null,
@@ -5481,8 +5482,8 @@
       "parental": {
         "exists": true,
         "durationMonths": {
-          "total": 36,
-          "paid": 36,
+          "total": 29.5,
+          "paid": 29.5,
           "wellPaid": 6.5
         },
         "entitlementType": "individual",
