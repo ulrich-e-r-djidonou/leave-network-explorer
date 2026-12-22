@@ -938,6 +938,107 @@
       "valeur": null,
       "justification": "Table 3 (post-natal parental leave, months per couple), PDF p. 25: 6 / 3 / 2.7.",
       "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=25"
+    },
+    {
+      "entite": "AT",
+      "champ": "parental.durationRanges",
+      "valeur": {
+        "paid": [
+          14.2,
+          35.4
+        ]
+      },
+      "justification": "Table 3, PDF p. 21: paid parental leave given as a range, 14.2-35.4 months per couple. Both bounds are shown; the lower bound is used in totals and rankings.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=21"
+    },
+    {
+      "entite": "AT",
+      "champ": "parental.durationMonths.paid",
+      "valeur": 14.2,
+      "justification": "Table 3, PDF p. 21: paid parental leave given as a range, 14.2-35.4 months per couple. Both bounds are shown; the lower bound is used in totals and rankings.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=21"
+    },
+    {
+      "entite": "DE",
+      "champ": "parental.durationRanges",
+      "valeur": {
+        "paid": [
+          14,
+          28
+        ]
+      },
+      "justification": "Table 3, PDF p. 22: paid parental leave given as a range, 14-28 months per couple. Both bounds are shown; the lower bound is used in totals and rankings.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=22"
+    },
+    {
+      "entite": "DE",
+      "champ": "parental.durationMonths.paid",
+      "valeur": 14,
+      "justification": "Table 3, PDF p. 22: paid parental leave given as a range, 14-28 months per couple. Both bounds are shown; the lower bound is used in totals and rankings.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=22"
+    },
+    {
+      "entite": "LV",
+      "champ": "parental.durationRanges",
+      "valeur": {
+        "paid": [
+          13,
+          19
+        ]
+      },
+      "justification": "Table 3, PDF p. 23: paid parental leave given as a range, 13-19 months per couple. Both bounds are shown; the lower bound is used in totals and rankings.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=23"
+    },
+    {
+      "entite": "LV",
+      "champ": "parental.durationMonths.paid",
+      "valeur": 13,
+      "justification": "Table 3, PDF p. 23: paid parental leave given as a range, 13-19 months per couple. Both bounds are shown; the lower bound is used in totals and rankings.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=23"
+    },
+    {
+      "entite": "CZ",
+      "champ": "parental.durationRanges",
+      "valeur": {
+        "paid": [
+          6.5,
+          36
+        ]
+      },
+      "justification": "Table 3, PDF p. 22: paid parental leave given as a range, 6.5-36 months per couple. Both bounds are shown; the lower bound is used in totals and rankings.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=22"
+    },
+    {
+      "entite": "CZ",
+      "champ": "parental.durationMonths.paid",
+      "valeur": 6.5,
+      "justification": "Table 3, PDF p. 22: paid parental leave given as a range, 6.5-36 months per couple. Both bounds are shown; the lower bound is used in totals and rankings.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=22"
+    },
+    {
+      "entite": "US",
+      "champ": "parental.exists",
+      "valeur": false,
+      "justification": "Tables 1 and 3, PDF p. 14 and 25: United States = '..' (no statutory leave or payment). FMLA kept as an explanatory note.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=25"
+    },
+    {
+      "entite": "US",
+      "champ": "parental.durationMonths",
+      "valeur": {
+        "total": 0,
+        "paid": 0,
+        "wellPaid": 0
+      },
+      "justification": "Tables 1 and 3, PDF p. 14 and 25: United States = '..' (no statutory leave or payment). FMLA kept as an explanatory note.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=25"
+    },
+    {
+      "entite": "US",
+      "champ": "parental.notes",
+      "valeur": "Not counted as parental leave in the report's comparative tables ('..'). The federal Family and Medical Leave Act (FMLA) gives up to 12 weeks of unpaid, job-protected leave to eligible employees.",
+      "justification": "Tables 1 and 3, PDF p. 14 and 25: United States = '..' (no statutory leave or payment). FMLA kept as an explanatory note.",
+      "source": "https://leavenetwork.org/fileadmin/user_upload/leavenetwork/Annual_Reviews/2026/Dobrotic_et_al_LP_R_2026_final_web.pdf#page=25"
     }
   ]
 }

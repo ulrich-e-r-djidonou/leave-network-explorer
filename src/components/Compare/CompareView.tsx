@@ -1,7 +1,7 @@
 import { EditionBadge } from "../Layout/EditionBadge";
 import { useState, useMemo, useRef } from "react";
 import type { Country } from "../../types";
-import { formatDuration, getGenderEqualityScore, getGenerosityScore } from "../../utils/calculations";
+import { formatDuration, formatLeaveDuration, getGenderEqualityScore, getGenerosityScore } from "../../utils/calculations";
 import { getComparableEntities } from "../../hooks/useCountryData";
 import { getCountryName } from "../../utils/countryNames";
 import { X, Search, Download } from "lucide-react";
@@ -214,8 +214,8 @@ export function CompareView({ countries }: Props) {
                 <CompareRow label={t('compare_row_mat_total')} values={selected.map((c) => formatDuration(c.maternity.durationMonths.total, lang))} />
                 <CompareRow label={t('compare_row_mat_wellpaid')} values={selected.map((c) => formatDuration(c.maternity.durationMonths.wellPaid, lang))} />
                 <CompareRow label={t('compare_row_pat_total')} values={selected.map((c) => formatDuration(c.paternity.durationMonths.total, lang))} />
-                <CompareRow label={t('compare_row_par_total')} values={selected.map((c) => formatDuration(c.parental.durationMonths.total, lang))} />
-                <CompareRow label={t('compare_row_par_wellpaid')} values={selected.map((c) => formatDuration(c.parental.durationMonths.wellPaid, lang))} />
+                <CompareRow label={t('compare_row_par_total')} values={selected.map((c) => formatLeaveDuration(c.parental, 'total', lang))} />
+                <CompareRow label={t('compare_row_par_wellpaid')} values={selected.map((c) => formatLeaveDuration(c.parental, 'wellPaid', lang))} />
                 <CompareRow label={t('compare_row_entitlement')} values={selected.map((c) => c.parental.entitlementType || t('na'))} />
                 <CompareRow label={t('compare_row_father_quota')} values={selected.map((c) => formatDuration(c.parental.fatherQuotaMonths, lang))} />
                 <CompareRow label={t('compare_row_sick')} values={selected.map((c) => c.otherMeasures.sickChildLeave.exists ? c.otherMeasures.sickChildLeave.daysPerYear ? `${c.otherMeasures.sickChildLeave.daysPerYear} ${lang === 'en' ? 'd/yr' : 'j/an'}` : t('yes') : t('no'))} />

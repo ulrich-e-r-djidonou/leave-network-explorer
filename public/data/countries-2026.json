@@ -323,7 +323,13 @@
         "ceiling": true,
         "flexPartTime": true,
         "flexBlocks": true,
-        "fundingSource": "FLAF (Family Burden Equalisation Fund)"
+        "fundingSource": "FLAF (Family Burden Equalisation Fund)",
+        "durationRanges": {
+          "paid": [
+            14.2,
+            35.4
+          ]
+        }
       },
       "childcareLeave": {
         "exists": false,
@@ -2103,7 +2109,7 @@
         "exists": true,
         "durationMonths": {
           "total": 36,
-          "paid": 36,
+          "paid": 6.5,
           "wellPaid": 6.5
         },
         "entitlementType": "family",
@@ -2116,7 +2122,13 @@
         "ceiling": true,
         "flexPartTime": true,
         "flexBlocks": true,
-        "fundingSource": "General taxation"
+        "fundingSource": "General taxation",
+        "durationRanges": {
+          "paid": [
+            6.5,
+            36
+          ]
+        }
       },
       "childcareLeave": {
         "exists": false,
@@ -2694,7 +2706,13 @@
         "reducedByMaternity": [
           "total",
           "paid"
-        ]
+        ],
+        "durationRanges": {
+          "paid": [
+            14,
+            28
+          ]
+        }
       },
       "childcareLeave": {
         "exists": true,
@@ -3931,7 +3949,13 @@
         "flexPartTime": false,
         "flexBlocks": true,
         "fundingSource": "Social insurance",
-        "notes": "18 months per parent (individual), but only one can receive benefit for max 17 months. Two options: 19 months at 43.75% or 13 months at 60%. 2 non-transferable months per parent. In 2025, benefit reduced to 75% of normal amount. Child care allowance also available (EUR 171/month until 18 months, EUR 42.69 until 24 months)."
+        "notes": "18 months per parent (individual), but only one can receive benefit for max 17 months. Two options: 19 months at 43.75% or 13 months at 60%. 2 non-transferable months per parent. In 2025, benefit reduced to 75% of normal amount. Child care allowance also available (EUR 171/month until 18 months, EUR 42.69 until 24 months).",
+        "durationRanges": {
+          "paid": [
+            13,
+            19
+          ]
+        }
       },
       "childcareLeave": {
         "exists": false,
@@ -6607,9 +6631,9 @@
         "fundingSource": "No federal statutory entitlement"
       },
       "parental": {
-        "exists": true,
+        "exists": false,
         "durationMonths": {
-          "total": 2.8,
+          "total": 0,
           "paid": 0,
           "wellPaid": 0
         },
@@ -6623,7 +6647,8 @@
         "ceiling": false,
         "flexPartTime": false,
         "flexBlocks": true,
-        "fundingSource": "FMLA: 12 weeks unpaid, job-protected leave. Only ~58% of private sector workers eligible due to employer size and tenure requirements."
+        "fundingSource": "FMLA: 12 weeks unpaid, job-protected leave. Only ~58% of private sector workers eligible due to employer size and tenure requirements.",
+        "notes": "Not counted as parental leave in the report's comparative tables ('..'). The federal Family and Medical Leave Act (FMLA) gives up to 12 weeks of unpaid, job-protected leave to eligible employees."
       },
       "childcareLeave": {
         "exists": false,

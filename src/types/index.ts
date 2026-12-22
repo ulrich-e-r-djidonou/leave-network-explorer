@@ -13,6 +13,8 @@ export interface BirthOrderVariation {
 export interface LeavePolicy {
   exists: boolean;
   durationMonths: Duration;
+  /** Range printed in the report (e.g. 14.2-35.4). durationMonths keeps the lower bound for totals and rankings. */
+  durationRanges?: Partial<Record<"total" | "paid" | "wellPaid", [number, number]>>;
   paymentRate: number | null;
   paymentType: "earnings-related" | "flat-rate" | "mixed" | "unpaid" | null;
   ceiling: boolean;

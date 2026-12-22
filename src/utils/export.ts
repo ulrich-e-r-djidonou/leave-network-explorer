@@ -59,7 +59,7 @@ export function exportToCSV(countries: Country[], filename = "leave_network_data
     c.paternity?.paymentRate ?? "",
     c.paternity?.obligatory ? "Oui" : "Non",
     c.parental?.durationMonths?.total ?? "",
-    c.parental?.durationMonths?.paid ?? "",
+    c.parental?.durationRanges?.paid ? c.parental.durationRanges.paid.join("-") : c.parental?.durationMonths?.paid ?? "",
     c.parental?.durationMonths?.wellPaid ?? "",
     c.parental?.paymentRate ?? "",
     c.parental?.entitlementType ?? "",

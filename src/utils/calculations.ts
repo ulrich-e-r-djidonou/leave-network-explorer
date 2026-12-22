@@ -124,6 +124,21 @@ export function formatDuration(months: number | null, lang: 'fr' | 'en' = 'fr'):
   return `${formatted} ${label}`;
 }
 
+/** Format a leave duration, showing both bounds when the report gives a range */
+export function formatLeaveDuration(
+  leave: { durationMonths?: { total: number | null; paid: number | null; wellPaid: number | null } | null; durationRanges?: Partial<Record<'total' | 'paid' | 'wellPaid', [number, number]>> } | null | undefined,
+  field: 'total' | 'paid' | 'wellPaid',
+  lang: 'fr' | 'en' = 'fr'
+): string {
+  const range = leave?.durationRanges?.[field];
+  if (range) {
+    const [lo, hi] = range;
+    const num = (v: number) => (v % 1 === 0 ? `${v}` : v.toFixed(2).replace(/0+$/, '').replace(/\.$/, ''));
+    return lang === 'en' ? `${num(lo)} to ${num(hi)} months` : `${num(lo)} à ${num(hi)} mois`;
+  }
+  return formatDuration(leave?.durationMonths?.[field] ?? null, lang);
+}
+
 /** Get color for a value on a gradient scale */
 export function getColorForValue(
   value: number | null,

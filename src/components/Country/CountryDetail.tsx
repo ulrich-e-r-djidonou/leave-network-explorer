@@ -1,5 +1,5 @@
 import type { Country, SubnationalEntity } from "../../types";
-import { formatDuration, getGenderEqualityScore, getGenerosityScore } from "../../utils/calculations";
+import { formatDuration, formatLeaveDuration, getGenderEqualityScore, getGenerosityScore } from "../../utils/calculations";
 import { LeaveTimeline } from "./LeaveTimeline";
 import { X, ExternalLink } from "lucide-react";
 import { useTranslation } from "../../hooks/useTranslation";
@@ -284,9 +284,9 @@ function LeaveSection({
         {title}
       </h4>
       <div className="mt-3 grid grid-cols-2 gap-x-4 gap-y-2 text-xs sm:text-sm">
-        <Detail label={t('total_duration')} value={formatDuration(leave.durationMonths.total, lang)} before={was(`${leaveKey}.durationMonths.total`, 'months')} />
-        <Detail label={t('paid_duration')} value={formatDuration(leave.durationMonths.paid, lang)} before={was(`${leaveKey}.durationMonths.paid`, 'months')} />
-        <Detail label={t('well_paid')} value={formatDuration(leave.durationMonths.wellPaid, lang)} before={was(`${leaveKey}.durationMonths.wellPaid`, 'months')} />
+        <Detail label={t('total_duration')} value={formatLeaveDuration(leave, 'total', lang)} before={was(`${leaveKey}.durationMonths.total`, 'months')} />
+        <Detail label={t('paid_duration')} value={formatLeaveDuration(leave, 'paid', lang)} before={was(`${leaveKey}.durationMonths.paid`, 'months')} />
+        <Detail label={t('well_paid')} value={formatLeaveDuration(leave, 'wellPaid', lang)} before={was(`${leaveKey}.durationMonths.wellPaid`, 'months')} />
         <Detail
           label={t('rate')}
           value={leave.paymentRate ? `${leave.paymentRate}%` : leave.paymentType || t('na')}
